@@ -1,0 +1,20 @@
+{
+  "provider": "AlgoSpecial",
+  "symbol": "XAUUSD",
+  "timeframe": "M1",
+  "requested_date": "2024-10-29",
+  "provider_timestamp_timezone": "UNRESOLVED",
+  "received_at_utc": "2026-12-26T17:25:32.994154+00:00",
+  "provider_declared_rows": 1377,
+  "received_rows": 1377,
+  "sha256": "425b25cf81104340cffb69ecef2bd29ec29814242fe6f36e9c4bbc4b95b01357",
+  "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\29\\425b25cf81104340cffb69ecef2bd29ec29814242fe6f36e9c4bbc4b95b01357.json",
+  "request_parameters": {
+    "symbol": "XAUUSD",
+    "tf": "M1",
+    "from": "2024-10-29",
+    "to": "2024-10-29",
+    "format": "json"
+  },
+  "timestamp_conversion_performed": false
+}

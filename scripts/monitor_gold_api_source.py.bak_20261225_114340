@@ -1,0 +1,364 @@
+﻿from __future__ import annotations
+
+import json
+import time
+import urllib.request
+from datetime import datetime, timezone
+
+from sqlalchemy import text
+
+from gis.db import engine
+
+
+API_URL = "https://api.gold-api.com/price/XAU"
+PROVIDER_NAME = "Gold-API"
+DATASET_NAME = "XAU Spot Price"
+ALERT_TYPE = "SOURCE_HEALTH"
+ALERT_ENTITY_TYPE = "SOURCE"
+UNAVAILABLE_AFTER_FAILURES = 3
+
+
+def load_source_configuration():
+    with engine.connect() as connection:
+        row = connection.execute(
+            text("""
+                SELECT
+                    s.source_id,
+                    p.request_timeout_seconds,
+                    p.policy_version
+                FROM evidence.sources s
+                JOIN evidence.source_availability_policies p
+                  ON p.source_id = s.source_id
+                WHERE s.provider_name = :provider
+                  AND s.dataset_name = :dataset
+                  AND s.is_active = TRUE
+                  AND p.policy_status = 'APPROVED'
+                  AND p.schedule_mode = 'ALWAYS'
+                  AND p.effective_from <= NOW()
+                  AND (
+                      p.effective_until IS NULL
+                      OR p.effective_until > NOW()
+                  )
+                ORDER BY p.policy_version DESC
+                LIMIT 1
+            """),
+            {
+                "provider": PROVIDER_NAME,
+                "dataset": DATASET_NAME,
+            },
+        ).mappings().one_or_none()
+
+    if row is None:
+        raise RuntimeError(
+            "No active source or approved ALWAYS availability policy found."
+        )
+
+    return row
+
+
+def check_provider(timeout_seconds: int) -> dict:
+    request = urllib.request.Request(
+        API_URL,
+        headers={"Accept": "application/json"},
+    )
+
+    started = time.perf_counter()
+
+    try:
+        with urllib.request.urlopen(
+            request,
+            timeout=timeout_seconds,
+        ) as response:
+            status_code = response.status
+            payload = json.loads(response.read().decode("utf-8"))
+
+        response_time_ms = int(
+            (time.perf_counter() - started) * 1000
+        )
+
+        if status_code != 200:
+            raise RuntimeError(
+                f"Unexpected HTTP status: {status_code}"
+            )
+
+        if (
+            payload.get("symbol") != "XAU"
+            or payload.get("currency") != "USD"
+            or float(payload.get("price", 0)) <= 0
+            or not payload.get("updatedAt")
+        ):
+            raise ValueError("Invalid Gold-API response payload.")
+
+        datetime.fromisoformat(
+            payload["updatedAt"].replace("Z", "+00:00")
+        )
+
+        return {
+            "success": True,
+            "response_time_ms": response_time_ms,
+            "http_status": status_code,
+            "provider_timestamp": payload["updatedAt"],
+            "error": None,
+        }
+
+    except Exception as exc:
+        response_time_ms = int(
+            (time.perf_counter() - started) * 1000
+        )
+
+        return {
+            "success": False,
+            "response_time_ms": response_time_ms,
+            "http_status": None,
+            "provider_timestamp": None,
+            "error": f"{type(exc).__name__}: {exc}",
+        }
+
+
+def persist_health(source_id, check: dict) -> dict:
+    now = datetime.now(timezone.utc)
+
+    with engine.begin() as connection:
+        connection.execute(
+            text("""
+                SELECT pg_advisory_xact_lock(
+                    hashtext('GIS_SOURCE_HEALTH_GOLD_API')
+                )
+            """)
+        )
+
+        previous = connection.execute(
+            text("""
+                SELECT
+                    consecutive_failures,
+                    last_success_at
+                FROM system.source_health
+                WHERE source_id = :source_id
+                ORDER BY checked_at DESC
+                LIMIT 1
+            """),
+            {"source_id": source_id},
+        ).mappings().one_or_none()
+
+        previous_failures = (
+            previous["consecutive_failures"] if previous else 0
+        )
+        previous_success = (
+            previous["last_success_at"] if previous else None
+        )
+
+        if check["success"]:
+            health_status = "HEALTHY"
+            consecutive_failures = 0
+            last_success_at = now
+            severity = None
+        else:
+            consecutive_failures = previous_failures + 1
+            last_success_at = previous_success
+
+            if consecutive_failures >= UNAVAILABLE_AFTER_FAILURES:
+                health_status = "UNAVAILABLE"
+                severity = "ERROR"
+            else:
+                health_status = "DEGRADED"
+                severity = "WARNING"
+
+        details = {
+            "monitor": "gold_api_source_monitor",
+            "checked_at": now.isoformat(),
+            "http_status": check["http_status"],
+            "provider_timestamp": check["provider_timestamp"],
+            "response_time_ms": check["response_time_ms"],
+            "error": check["error"],
+        }
+
+        connection.execute(
+            text("""
+                INSERT INTO system.source_health (
+                    health_id,
+                    source_id,
+                    health_status,
+                    checked_at,
+                    response_time_ms,
+                    consecutive_failures,
+                    last_success_at,
+                    last_error,
+                    details
+                )
+                VALUES (
+                    gen_random_uuid(),
+                    :source_id,
+                    :health_status,
+                    :checked_at,
+                    :response_time_ms,
+                    :consecutive_failures,
+                    :last_success_at,
+                    :last_error,
+                    CAST(:details AS jsonb)
+                )
+            """),
+            {
+                "source_id": source_id,
+                "health_status": health_status,
+                "checked_at": now,
+                "response_time_ms": check["response_time_ms"],
+                "consecutive_failures": consecutive_failures,
+                "last_success_at": last_success_at,
+                "last_error": check["error"],
+                "details": json.dumps(details),
+            },
+        )
+
+        active_alert = connection.execute(
+            text("""
+                SELECT alert_id
+                FROM system.system_alerts
+                WHERE alert_type = :alert_type
+                  AND entity_type = :entity_type
+                  AND entity_id = :entity_id
+                  AND alert_status IN ('OPEN', 'ACKNOWLEDGED')
+                ORDER BY triggered_at DESC
+                LIMIT 1
+                FOR UPDATE
+            """),
+            {
+                "alert_type": ALERT_TYPE,
+                "entity_type": ALERT_ENTITY_TYPE,
+                "entity_id": str(source_id),
+            },
+        ).mappings().one_or_none()
+
+        if health_status == "HEALTHY":
+            if active_alert:
+                connection.execute(
+                    text("""
+                        UPDATE system.system_alerts
+                        SET
+                            alert_status = 'RESOLVED',
+                            resolved_at = :resolved_at,
+                            resolution_notes = :notes,
+                            metadata = CAST(:metadata AS jsonb)
+                        WHERE alert_id = :alert_id
+                    """),
+                    {
+                        "alert_id": active_alert["alert_id"],
+                        "resolved_at": now,
+                        "notes": "Provider health check succeeded.",
+                        "metadata": json.dumps(details),
+                    },
+                )
+
+        else:
+            description = (
+                f"{PROVIDER_NAME} health check failed. "
+                f"Consecutive failures: {consecutive_failures}. "
+                f"Latest error: {check['error']}"
+            )
+
+            if active_alert:
+                connection.execute(
+                    text("""
+                        UPDATE system.system_alerts
+                        SET
+                            severity = :severity,
+                            description = :description,
+                            metadata = CAST(:metadata AS jsonb)
+                        WHERE alert_id = :alert_id
+                    """),
+                    {
+                        "alert_id": active_alert["alert_id"],
+                        "severity": severity,
+                        "description": description,
+                        "metadata": json.dumps(details),
+                    },
+                )
+            else:
+                connection.execute(
+                    text("""
+                        INSERT INTO system.system_alerts (
+                            alert_id,
+                            alert_type,
+                            severity,
+                            alert_status,
+                            title,
+                            description,
+                            entity_type,
+                            entity_id,
+                            triggered_at,
+                            metadata
+                        )
+                        VALUES (
+                            gen_random_uuid(),
+                            :alert_type,
+                            :severity,
+                            'OPEN',
+                            :title,
+                            :description,
+                            :entity_type,
+                            :entity_id,
+                            :triggered_at,
+                            CAST(:metadata AS jsonb)
+                        )
+                    """),
+                    {
+                        "alert_type": ALERT_TYPE,
+                        "severity": severity,
+                        "title": f"{PROVIDER_NAME} source health issue",
+                        "description": description,
+                        "entity_type": ALERT_ENTITY_TYPE,
+                        "entity_id": str(source_id),
+                        "triggered_at": now,
+                        "metadata": json.dumps(details),
+                    },
+                )
+
+    return {
+        "health_status": health_status,
+        "consecutive_failures": consecutive_failures,
+        "response_time_ms": check["response_time_ms"],
+        "last_error": check["error"],
+    }
+
+
+def run_monitor() -> dict:
+    config = load_source_configuration()
+
+    check = check_provider(
+        timeout_seconds=config["request_timeout_seconds"]
+    )
+
+    health = persist_health(
+        source_id=config["source_id"],
+        check=check,
+    )
+
+    return {
+        "provider": PROVIDER_NAME,
+        "dataset": DATASET_NAME,
+        "source_id": str(config["source_id"]),
+        "policy_version": config["policy_version"],
+        **health,
+    }
+
+
+if __name__ == "__main__":
+    import json
+
+    try:
+        print(
+            json.dumps(
+                run_monitor(),
+                indent=2,
+                ensure_ascii=False,
+                default=str,
+            )
+        )
+    except Exception as exc:
+        print(
+            json.dumps({
+                "status": "FAILED",
+                "error_type": type(exc).__name__,
+                "error": str(exc),
+            }, indent=2, ensure_ascii=False)
+        )
+        raise

@@ -1,0 +1,262 @@
+{
+  "provider": "AlgoSpecial",
+  "symbol": "XAUUSD",
+  "timeframe": "M1",
+  "start_date": "2025-09-27",
+  "end_date": "2025-10-27",
+  "total_days": 31,
+  "updated_at_utc": "2026-12-26T18:08:16.000643+00:00",
+  "resume_supported": true,
+  "no_data_days": 5,
+  "failed_days": 0,
+  "days": [
+    {
+      "trading_date": "2025-09-27",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2025-09-27"
+    },
+    {
+      "trading_date": "2025-09-28",
+      "status": "DOWNLOADED",
+      "record_count": 115,
+      "sha256": "8c7ec50d1066ecf283e1d586014a81af14f549d667434e94cd24f7ef696eec06",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\09\\28\\8c7ec50d1066ecf283e1d586014a81af14f549d667434e94cd24f7ef696eec06.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-09-29",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "37e6f2b800cc89058d7f5a7aa86678623162fe84f1b781d3962ab1246048a714",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\09\\29\\37e6f2b800cc89058d7f5a7aa86678623162fe84f1b781d3962ab1246048a714.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-09-30",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "9bc105f46d6588a3a23541b49245402bb67245e4c01e8e63083ae2fcf601acbd",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\09\\30\\9bc105f46d6588a3a23541b49245402bb67245e4c01e8e63083ae2fcf601acbd.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-01",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "b2f10a54178757bffc00d7e46af038a6348e7dd183dfb489f47596b55b493f34",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\01\\b2f10a54178757bffc00d7e46af038a6348e7dd183dfb489f47596b55b493f34.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-02",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "b60460d966d3b0d0d82201790ff35c4ff07442584dd9916a9100b344ebed7ba8",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\02\\b60460d966d3b0d0d82201790ff35c4ff07442584dd9916a9100b344ebed7ba8.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-03",
+      "status": "DOWNLOADED",
+      "record_count": 1258,
+      "sha256": "497169f0729f5111a959fe85ebf94b29f9ad1157dde487713d7adf9d6dcdda09",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\03\\497169f0729f5111a959fe85ebf94b29f9ad1157dde487713d7adf9d6dcdda09.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-04",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2025-10-04"
+    },
+    {
+      "trading_date": "2025-10-05",
+      "status": "DOWNLOADED",
+      "record_count": 115,
+      "sha256": "d73f43205e2d004aae103fa6801b301b1ae0f1a5385ca6d93ba2fff03fad762a",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\05\\d73f43205e2d004aae103fa6801b301b1ae0f1a5385ca6d93ba2fff03fad762a.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-06",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "0ac4e8fbd6d07aedbc9db2578f85aafd09a65dff498b23f866eb84764fd67d32",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\06\\0ac4e8fbd6d07aedbc9db2578f85aafd09a65dff498b23f866eb84764fd67d32.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-07",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "39042e12c7412d11e86d21a799da5fb65e3e5c7c648e333bda42571e38c8973c",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\07\\39042e12c7412d11e86d21a799da5fb65e3e5c7c648e333bda42571e38c8973c.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-08",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "954474b9d51e049722be82ec8356e5277e3271bd552d389c414c26da52e353d5",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\08\\954474b9d51e049722be82ec8356e5277e3271bd552d389c414c26da52e353d5.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-09",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "d9b8b6324b742ff865550d77317e7b4cef608abc4bc8d91c45ac97fa57de4f32",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\09\\d9b8b6324b742ff865550d77317e7b4cef608abc4bc8d91c45ac97fa57de4f32.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-10",
+      "status": "DOWNLOADED",
+      "record_count": 1258,
+      "sha256": "8e5cf7312d002326d75765e03e951769088781b538ae4415f581d2c632653d89",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\10\\8e5cf7312d002326d75765e03e951769088781b538ae4415f581d2c632653d89.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-11",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2025-10-11"
+    },
+    {
+      "trading_date": "2025-10-12",
+      "status": "DOWNLOADED",
+      "record_count": 115,
+      "sha256": "92b7139a2a4974f82a04fe969dd78c9d75f7874b5e5ef57dad52f458a60683a1",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\12\\92b7139a2a4974f82a04fe969dd78c9d75f7874b5e5ef57dad52f458a60683a1.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-13",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "d5b03e74d79862684f096e40001074a6f4a55ec52a3e00ce38bf756ab58ae086",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\13\\d5b03e74d79862684f096e40001074a6f4a55ec52a3e00ce38bf756ab58ae086.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-14",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "1aee07916e074a516baf2f8ead7a4f5ad1d40449da98ba49920fcbf21965d326",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\14\\1aee07916e074a516baf2f8ead7a4f5ad1d40449da98ba49920fcbf21965d326.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-15",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "10aecab0f21199ed1835be1b16a08cdde92f7b5ada85befe4cf5e64147b75b66",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\15\\10aecab0f21199ed1835be1b16a08cdde92f7b5ada85befe4cf5e64147b75b66.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-16",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "997af313992ffb2c8ab114b703f4e9c17a4a944c357b0d27663b36f3168d4cbd",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\16\\997af313992ffb2c8ab114b703f4e9c17a4a944c357b0d27663b36f3168d4cbd.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-17",
+      "status": "DOWNLOADED",
+      "record_count": 1258,
+      "sha256": "afad847a7c248c34dfde94cdd42b6a81342633b1fca08b49acb66256ffef0a81",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\17\\afad847a7c248c34dfde94cdd42b6a81342633b1fca08b49acb66256ffef0a81.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-18",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2025-10-18"
+    },
+    {
+      "trading_date": "2025-10-19",
+      "status": "DOWNLOADED",
+      "record_count": 115,
+      "sha256": "68c7932d29d337da543a994d69eb1644420fd340ac4699515580b86e50ef6ef8",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\19\\68c7932d29d337da543a994d69eb1644420fd340ac4699515580b86e50ef6ef8.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-20",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "8adbb4938f7064d319d977ebc6c03330d9464b923fce3ebb32eb3d4c9134f7cb",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\20\\8adbb4938f7064d319d977ebc6c03330d9464b923fce3ebb32eb3d4c9134f7cb.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-21",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "f3ecbb526178e2d38c5370002bce2e53d8dd4c159077ad61649529c9798ebb25",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\21\\f3ecbb526178e2d38c5370002bce2e53d8dd4c159077ad61649529c9798ebb25.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-22",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "f7ef922a78bfe06837fcdbdc5bf6ce97f0b2c220ab9baf0082e2956812b5c5a9",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\22\\f7ef922a78bfe06837fcdbdc5bf6ce97f0b2c220ab9baf0082e2956812b5c5a9.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-23",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "1677f33d102fa4aa2c6239d71039826af5bf7bd029792e30dee7ad280a00c173",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\23\\1677f33d102fa4aa2c6239d71039826af5bf7bd029792e30dee7ad280a00c173.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-24",
+      "status": "DOWNLOADED",
+      "record_count": 1258,
+      "sha256": "8fcf294d1fc7ae8817576d5c583797474da0996599dd8f946a43cfcd32ad5008",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\24\\8fcf294d1fc7ae8817576d5c583797474da0996599dd8f946a43cfcd32ad5008.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-25",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2025-10-25"
+    },
+    {
+      "trading_date": "2025-10-26",
+      "status": "DOWNLOADED",
+      "record_count": 115,
+      "sha256": "c795c95521099e0b33380bf120fdb5fc7ff8265242b9345dcc87aa35de487127",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\26\\c795c95521099e0b33380bf120fdb5fc7ff8265242b9345dcc87aa35de487127.json",
+      "error": null
+    },
+    {
+      "trading_date": "2025-10-27",
+      "status": "DOWNLOADED",
+      "record_count": 1376,
+      "sha256": "e15fae4d76d63ce0603a4557cfeeda3bd2b6517c3b949fac7dc158c040e4c3ee",
+      "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\27\\e15fae4d76d63ce0603a4557cfeeda3bd2b6517c3b949fac7dc158c040e4c3ee.json",
+      "error": null
+    }
+  ]
+}

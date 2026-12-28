@@ -1,0 +1,20 @@
+{
+  "provider": "AlgoSpecial",
+  "symbol": "XAUUSD",
+  "timeframe": "M1",
+  "requested_date": "2025-10-24",
+  "provider_timestamp_timezone": "UNRESOLVED",
+  "received_at_utc": "2026-12-26T18:07:59.458847+00:00",
+  "provider_declared_rows": 1258,
+  "received_rows": 1258,
+  "sha256": "8fcf294d1fc7ae8817576d5c583797474da0996599dd8f946a43cfcd32ad5008",
+  "raw_file": "data\\raw\\algospecial\\xauusd\\m1\\2025\\10\\24\\8fcf294d1fc7ae8817576d5c583797474da0996599dd8f946a43cfcd32ad5008.json",
+  "request_parameters": {
+    "symbol": "XAUUSD",
+    "tf": "M1",
+    "from": "2025-10-24",
+    "to": "2025-10-24",
+    "format": "json"
+  },
+  "timestamp_conversion_performed": false
+}

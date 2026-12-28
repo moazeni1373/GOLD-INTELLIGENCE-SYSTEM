@@ -1,0 +1,262 @@
+{
+  "provider": "AlgoSpecial",
+  "symbol": "XAUUSD",
+  "timeframe": "M1",
+  "start_date": "2024-10-21",
+  "end_date": "2024-11-20",
+  "total_days": 31,
+  "updated_at_utc": "2026-12-26T17:40:42.234466+00:00",
+  "resume_supported": true,
+  "no_data_days": 4,
+  "failed_days": 0,
+  "days": [
+    {
+      "trading_date": "2024-10-21",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "5d0ffae7803d66d75704213f28b8f74777f26e4188cbd2dc9a4890a30de32a73",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\21\\5d0ffae7803d66d75704213f28b8f74777f26e4188cbd2dc9a4890a30de32a73.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-22",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "5e88ca57d9547ef537ab856e16e464ca084b4a2e109dff01041b814d45691626",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\22\\5e88ca57d9547ef537ab856e16e464ca084b4a2e109dff01041b814d45691626.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-23",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "9195431a956f7752f0ba8b9eefb367b3ff5d651cbe521e3a59bef9c0e29329e3",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\23\\9195431a956f7752f0ba8b9eefb367b3ff5d651cbe521e3a59bef9c0e29329e3.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-24",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "58af586b84ea16ca598f2f7a3a4b5d14d38bb375406608ac317a69627a5a9a4d",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\24\\58af586b84ea16ca598f2f7a3a4b5d14d38bb375406608ac317a69627a5a9a4d.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-25",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1258,
+      "sha256": "95856ec34ef5d3366c4f9fce08ba4f0298be8754a3c4eff6d2e18c94c6b7a2ca",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\25\\95856ec34ef5d3366c4f9fce08ba4f0298be8754a3c4eff6d2e18c94c6b7a2ca.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-26",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2024-10-26"
+    },
+    {
+      "trading_date": "2024-10-27",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 115,
+      "sha256": "a8f597d455c1fdbf94864eddf61f88e6daf27da25c8113ffc1c7149d02a99e10",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\27\\a8f597d455c1fdbf94864eddf61f88e6daf27da25c8113ffc1c7149d02a99e10.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-28",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "a05b14b920a15b90c7fe3fbf11c8cc520722c4a3760d275d3ca7152902d6ff6e",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\28\\a05b14b920a15b90c7fe3fbf11c8cc520722c4a3760d275d3ca7152902d6ff6e.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-29",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "425b25cf81104340cffb69ecef2bd29ec29814242fe6f36e9c4bbc4b95b01357",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\29\\425b25cf81104340cffb69ecef2bd29ec29814242fe6f36e9c4bbc4b95b01357.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-30",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "c4fbd90d9e15fbde219837cb1f84a9b077ebb41d6103ec6bcbef449263b5034a",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\30\\c4fbd90d9e15fbde219837cb1f84a9b077ebb41d6103ec6bcbef449263b5034a.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-10-31",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "bec4ea53bb725b35c10d5616cca33b11866e9086ebe6062d5bdcf3323b546f10",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\10\\31\\bec4ea53bb725b35c10d5616cca33b11866e9086ebe6062d5bdcf3323b546f10.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-01",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1258,
+      "sha256": "10b2dd27a96c4c178d221977e534479378172563b71492e1a7af36f8b4ee6c31",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\01\\10b2dd27a96c4c178d221977e534479378172563b71492e1a7af36f8b4ee6c31.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-02",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2024-11-02"
+    },
+    {
+      "trading_date": "2024-11-03",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 55,
+      "sha256": "8185812e5c03eb6db4c86a030148638fd5eb57eefe46bfd387e4a2633fd07d9b",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\03\\8185812e5c03eb6db4c86a030148638fd5eb57eefe46bfd387e4a2633fd07d9b.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-04",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "d4bff16384ef2acfc6743293dfee2a32eb8e734a46ab41b111a114df075bb5cc",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\04\\d4bff16384ef2acfc6743293dfee2a32eb8e734a46ab41b111a114df075bb5cc.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-05",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "0f8cfa8ccad3d00834db261cc38280e29dbff2fe9009601f3a5df0b8e0276326",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\05\\0f8cfa8ccad3d00834db261cc38280e29dbff2fe9009601f3a5df0b8e0276326.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-06",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "9e4afabe53e7bd1632fc27edc48abfdf92431e1c610d7016ba26042a07ade51c",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\06\\9e4afabe53e7bd1632fc27edc48abfdf92431e1c610d7016ba26042a07ade51c.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-07",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "6c68f7c1aa217549c44625cf6b1936a1807f44f2301e03cc85154a16fdc1e0d7",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\07\\6c68f7c1aa217549c44625cf6b1936a1807f44f2301e03cc85154a16fdc1e0d7.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-08",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1318,
+      "sha256": "8733b8ed6d1414a93cb2fc392e02fe62d9535add3d5723221ed749a4ffabebfc",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\08\\8733b8ed6d1414a93cb2fc392e02fe62d9535add3d5723221ed749a4ffabebfc.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-09",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2024-11-09"
+    },
+    {
+      "trading_date": "2024-11-10",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 55,
+      "sha256": "db0309b5627a52b6b1eb24fbe8517392ca932a2ce7e1df67439232c95c641059",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\10\\db0309b5627a52b6b1eb24fbe8517392ca932a2ce7e1df67439232c95c641059.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-11",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "c0b4f561e9410315831d669e35496cac53f2baeebedfe7ea489d3a663f2d8802",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\11\\c0b4f561e9410315831d669e35496cac53f2baeebedfe7ea489d3a663f2d8802.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-12",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "8375d0228d07c06a198c7ffe576e7805ee66ed54e3daf18d748594abeca69326",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\12\\8375d0228d07c06a198c7ffe576e7805ee66ed54e3daf18d748594abeca69326.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-13",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "8e6c27c280983dc184c6a1871bed3a6668bf414715b5e66d0e0a0fcc0a6e2f2d",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\13\\8e6c27c280983dc184c6a1871bed3a6668bf414715b5e66d0e0a0fcc0a6e2f2d.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-14",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "d967672c6d3c0baae8b637fe4371eabd7584b44de9970602809e6a107db80d1e",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\14\\d967672c6d3c0baae8b637fe4371eabd7584b44de9970602809e6a107db80d1e.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-15",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1318,
+      "sha256": "9960763aae3c52e06468e75bf8a6320960cc2e7c85a4d55b2a53c67ddfc250d1",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\15\\9960763aae3c52e06468e75bf8a6320960cc2e7c85a4d55b2a53c67ddfc250d1.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-16",
+      "status": "NO_DATA",
+      "record_count": 0,
+      "sha256": null,
+      "raw_file": null,
+      "error": "No candle records available for 2024-11-16"
+    },
+    {
+      "trading_date": "2024-11-17",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 55,
+      "sha256": "f7caa0dc499e89f0b7546d19e1432607e95145d3e7a4e10bffa59d7581319132",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\17\\f7caa0dc499e89f0b7546d19e1432607e95145d3e7a4e10bffa59d7581319132.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-18",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "3383440c8e0e907c41e0bc86cb3685ac2c49bbdd9a48c7e22fbcd0b40029c647",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\18\\3383440c8e0e907c41e0bc86cb3685ac2c49bbdd9a48c7e22fbcd0b40029c647.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-19",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "99d051b67e0f8de2d79b590dbb95f1317c3d9239f4fc9509f977ad4a50dc02fc",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\19\\99d051b67e0f8de2d79b590dbb95f1317c3d9239f4fc9509f977ad4a50dc02fc.json",
+      "error": null
+    },
+    {
+      "trading_date": "2024-11-20",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1377,
+      "sha256": "e4115cff39a9579a25e6b45b458e1f1ec8357e892b0ff86ade5bffaec3d92164",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2024\\11\\20\\e4115cff39a9579a25e6b45b458e1f1ec8357e892b0ff86ade5bffaec3d92164.json",
+      "error": null
+    }
+  ]
+}

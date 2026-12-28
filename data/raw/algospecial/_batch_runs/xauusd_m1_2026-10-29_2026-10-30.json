@@ -1,0 +1,28 @@
+{
+  "provider": "AlgoSpecial",
+  "symbol": "XAUUSD",
+  "timeframe": "M1",
+  "start_date": "2026-10-29",
+  "end_date": "2026-10-30",
+  "total_days": 2,
+  "updated_at_utc": "2026-12-25T20:33:35.818173+00:00",
+  "resume_supported": true,
+  "days": [
+    {
+      "trading_date": "2026-10-29",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1378,
+      "sha256": "55ed862d43e267abbe69235fd680ec6b30f25bf11e7624dd0672dba6fd850715",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2026\\10\\29\\55ed862d43e267abbe69235fd680ec6b30f25bf11e7624dd0672dba6fd850715.json",
+      "error": null
+    },
+    {
+      "trading_date": "2026-10-30",
+      "status": "SKIPPED_VALID_ARCHIVE",
+      "record_count": 1258,
+      "sha256": "0feeec4056dd7f2b1d43e42ed6c95d28a4963f2edd3472cbc2511fd1d50ee261",
+      "raw_file": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1\\2026\\10\\30\\0feeec4056dd7f2b1d43e42ed6c95d28a4963f2edd3472cbc2511fd1d50ee261.json",
+      "error": null
+    }
+  ]
+}

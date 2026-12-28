@@ -1,0 +1,14 @@
+{
+  "timeframe": "M1",
+  "record_count": 55,
+  "duplicate_count": 0,
+  "out_of_order_count": 0,
+  "invalid_ohlc_count": 0,
+  "gap_count": 0,
+  "missing_intervals_estimate": 0,
+  "timestamp_timezone": "UNRESOLVED_PROVIDER_SERVER_TIME",
+  "timestamp_conversion_performed": false,
+  "tick_volume_semantics": "TICK_VOLUME",
+  "spread_unit": "UNRESOLVED_BROKER_POINTS",
+  "gaps_are_observations_not_automatic_rejections": true
+}

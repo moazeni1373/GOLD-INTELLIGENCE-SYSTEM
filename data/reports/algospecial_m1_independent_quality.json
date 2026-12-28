@@ -1,0 +1,4507 @@
+{
+  "analyzer": "AlgoSpecialHistoricalQualityAnalyzer",
+  "version": "1.0.0",
+  "symbol": "XAUUSD",
+  "timeframe": "M1",
+  "timestamp_basis": "BROKER_SERVER_TIME_UNRESOLVED",
+  "price_basis": "UNKNOWN",
+  "archive_root": "C:\\Ebrahim-AI-Agent\\GOLD-INTELLIGENCE-SYSTEM\\data\\raw\\algospecial\\xauusd\\m1",
+  "files_read": 632,
+  "unreadable_files": 0,
+  "records_seen": 717330,
+  "valid_records": 717330,
+  "invalid_records": 0,
+  "first_timestamp_raw": "2024-10-21T00:00:00",
+  "last_timestamp_raw": "2026-10-30T20:57:00",
+  "issue_counts": {
+    "FLAT_CANDLE": 8,
+    "TIME_GAP": 438
+  },
+  "distributions": {
+    "candle_range": {
+      "count": 717330,
+      "min": 0.0,
+      "max": 131.67,
+      "mean": 1.867354,
+      "median": 1.362,
+      "p95": 4.87,
+      "p99": 9.337
+    },
+    "candle_body": {
+      "count": 717330,
+      "min": 0.0,
+      "max": 121.449,
+      "mean": 0.951789,
+      "median": 0.559,
+      "p95": 3.062,
+      "p99": 6.152
+    },
+    "tick_volume": {
+      "count": 717330,
+      "min": 1.0,
+      "max": 8286.0,
+      "mean": 229.915584,
+      "median": 161.0,
+      "p95": 616.0,
+      "p99": 1217.0
+    },
+    "spread_raw_broker_points": {
+      "count": 717330,
+      "min": 64.0,
+      "max": 4000.0,
+      "mean": 199.045398,
+      "median": 160.0,
+      "p95": 280.0,
+      "p99": 360.0
+    }
+  },
+  "gap_seconds": {
+    "count": 438,
+    "min": 120.0,
+    "max": 17460.0,
+    "mean": 3921.369863,
+    "median": 3840.0,
+    "p95": 3960.0,
+    "p99": 13793.4
+  },
+  "daily": [
+    {
+      "date": "2024-10-21",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-10-21T00:00:00",
+      "last_timestamp": "2024-10-21T23:59:00"
+    },
+    {
+      "date": "2024-10-22",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-10-22T00:00:00",
+      "last_timestamp": "2024-10-22T23:59:00"
+    },
+    {
+      "date": "2024-10-23",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-10-23T00:00:00",
+      "last_timestamp": "2024-10-23T23:59:00"
+    },
+    {
+      "date": "2024-10-24",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-10-24T00:00:00",
+      "last_timestamp": "2024-10-24T23:59:00"
+    },
+    {
+      "date": "2024-10-25",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2024-10-25T00:00:00",
+      "last_timestamp": "2024-10-25T20:57:00"
+    },
+    {
+      "date": "2024-10-27",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2024-10-27T22:05:00",
+      "last_timestamp": "2024-10-27T23:59:00"
+    },
+    {
+      "date": "2024-10-28",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-10-28T00:00:00",
+      "last_timestamp": "2024-10-28T23:59:00"
+    },
+    {
+      "date": "2024-10-29",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-10-29T00:00:00",
+      "last_timestamp": "2024-10-29T23:59:00"
+    },
+    {
+      "date": "2024-10-30",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-10-30T00:00:00",
+      "last_timestamp": "2024-10-30T23:59:00"
+    },
+    {
+      "date": "2024-10-31",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-10-31T00:00:00",
+      "last_timestamp": "2024-10-31T23:59:00"
+    },
+    {
+      "date": "2024-11-01",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2024-11-01T00:00:00",
+      "last_timestamp": "2024-11-01T20:57:00"
+    },
+    {
+      "date": "2024-11-03",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-11-03T23:05:00",
+      "last_timestamp": "2024-11-03T23:59:00"
+    },
+    {
+      "date": "2024-11-04",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-04T00:00:00",
+      "last_timestamp": "2024-11-04T23:59:00"
+    },
+    {
+      "date": "2024-11-05",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-05T00:00:00",
+      "last_timestamp": "2024-11-05T23:59:00"
+    },
+    {
+      "date": "2024-11-06",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-06T00:00:00",
+      "last_timestamp": "2024-11-06T23:59:00"
+    },
+    {
+      "date": "2024-11-07",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-07T00:00:00",
+      "last_timestamp": "2024-11-07T23:59:00"
+    },
+    {
+      "date": "2024-11-08",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2024-11-08T00:00:00",
+      "last_timestamp": "2024-11-08T21:57:00"
+    },
+    {
+      "date": "2024-11-10",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-11-10T23:05:00",
+      "last_timestamp": "2024-11-10T23:59:00"
+    },
+    {
+      "date": "2024-11-11",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-11T00:00:00",
+      "last_timestamp": "2024-11-11T23:59:00"
+    },
+    {
+      "date": "2024-11-12",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-12T00:00:00",
+      "last_timestamp": "2024-11-12T23:59:00"
+    },
+    {
+      "date": "2024-11-13",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-13T00:00:00",
+      "last_timestamp": "2024-11-13T23:59:00"
+    },
+    {
+      "date": "2024-11-14",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-14T00:00:00",
+      "last_timestamp": "2024-11-14T23:59:00"
+    },
+    {
+      "date": "2024-11-15",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2024-11-15T00:00:00",
+      "last_timestamp": "2024-11-15T21:57:00"
+    },
+    {
+      "date": "2024-11-17",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-11-17T23:05:00",
+      "last_timestamp": "2024-11-17T23:59:00"
+    },
+    {
+      "date": "2024-11-18",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-18T00:00:00",
+      "last_timestamp": "2024-11-18T23:59:00"
+    },
+    {
+      "date": "2024-11-19",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-19T00:00:00",
+      "last_timestamp": "2024-11-19T23:59:00"
+    },
+    {
+      "date": "2024-11-20",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-20T00:00:00",
+      "last_timestamp": "2024-11-20T23:59:00"
+    },
+    {
+      "date": "2024-11-21",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-21T00:00:00",
+      "last_timestamp": "2024-11-21T23:59:00"
+    },
+    {
+      "date": "2024-11-22",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2024-11-22T00:00:00",
+      "last_timestamp": "2024-11-22T21:57:00"
+    },
+    {
+      "date": "2024-11-24",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-11-24T23:05:00",
+      "last_timestamp": "2024-11-24T23:59:00"
+    },
+    {
+      "date": "2024-11-25",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-25T00:00:00",
+      "last_timestamp": "2024-11-25T23:59:00"
+    },
+    {
+      "date": "2024-11-26",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-26T00:00:00",
+      "last_timestamp": "2024-11-26T23:59:00"
+    },
+    {
+      "date": "2024-11-27",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-11-27T00:00:00",
+      "last_timestamp": "2024-11-27T23:59:00"
+    },
+    {
+      "date": "2024-11-28",
+      "records": 1150,
+      "valid_records": 1150,
+      "first_timestamp": "2024-11-28T00:00:00",
+      "last_timestamp": "2024-11-28T23:59:00"
+    },
+    {
+      "date": "2024-11-29",
+      "records": 1110,
+      "valid_records": 1110,
+      "first_timestamp": "2024-11-29T00:00:00",
+      "last_timestamp": "2024-11-29T18:29:00"
+    },
+    {
+      "date": "2024-12-01",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-12-01T23:05:00",
+      "last_timestamp": "2024-12-01T23:59:00"
+    },
+    {
+      "date": "2024-12-02",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-02T00:00:00",
+      "last_timestamp": "2024-12-02T23:59:00"
+    },
+    {
+      "date": "2024-12-03",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-03T00:00:00",
+      "last_timestamp": "2024-12-03T23:59:00"
+    },
+    {
+      "date": "2024-12-04",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-04T00:00:00",
+      "last_timestamp": "2024-12-04T23:59:00"
+    },
+    {
+      "date": "2024-12-05",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-05T00:00:00",
+      "last_timestamp": "2024-12-05T23:59:00"
+    },
+    {
+      "date": "2024-12-06",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2024-12-06T00:00:00",
+      "last_timestamp": "2024-12-06T21:57:00"
+    },
+    {
+      "date": "2024-12-09",
+      "records": 1225,
+      "valid_records": 1225,
+      "first_timestamp": "2024-12-09T02:32:00",
+      "last_timestamp": "2024-12-09T23:59:00"
+    },
+    {
+      "date": "2024-12-10",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-10T00:00:00",
+      "last_timestamp": "2024-12-10T23:59:00"
+    },
+    {
+      "date": "2024-12-11",
+      "records": 1368,
+      "valid_records": 1368,
+      "first_timestamp": "2024-12-11T00:00:00",
+      "last_timestamp": "2024-12-11T23:59:00"
+    },
+    {
+      "date": "2024-12-12",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-12T00:00:00",
+      "last_timestamp": "2024-12-12T23:59:00"
+    },
+    {
+      "date": "2024-12-13",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2024-12-13T00:00:00",
+      "last_timestamp": "2024-12-13T21:57:00"
+    },
+    {
+      "date": "2024-12-15",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-12-15T23:05:00",
+      "last_timestamp": "2024-12-15T23:59:00"
+    },
+    {
+      "date": "2024-12-16",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-16T00:00:00",
+      "last_timestamp": "2024-12-16T23:59:00"
+    },
+    {
+      "date": "2024-12-17",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-17T00:00:00",
+      "last_timestamp": "2024-12-17T23:59:00"
+    },
+    {
+      "date": "2024-12-18",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-18T00:00:00",
+      "last_timestamp": "2024-12-18T23:59:00"
+    },
+    {
+      "date": "2024-12-19",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-19T00:00:00",
+      "last_timestamp": "2024-12-19T23:59:00"
+    },
+    {
+      "date": "2024-12-20",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2024-12-20T00:00:00",
+      "last_timestamp": "2024-12-20T21:57:00"
+    },
+    {
+      "date": "2024-12-22",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-12-22T23:05:00",
+      "last_timestamp": "2024-12-22T23:59:00"
+    },
+    {
+      "date": "2024-12-23",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-23T00:00:00",
+      "last_timestamp": "2024-12-23T23:59:00"
+    },
+    {
+      "date": "2024-12-24",
+      "records": 1110,
+      "valid_records": 1110,
+      "first_timestamp": "2024-12-24T00:00:00",
+      "last_timestamp": "2024-12-24T18:29:00"
+    },
+    {
+      "date": "2024-12-25",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-12-25T23:05:00",
+      "last_timestamp": "2024-12-25T23:59:00"
+    },
+    {
+      "date": "2024-12-26",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-26T00:00:00",
+      "last_timestamp": "2024-12-26T23:59:00"
+    },
+    {
+      "date": "2024-12-27",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2024-12-27T00:00:00",
+      "last_timestamp": "2024-12-27T21:57:00"
+    },
+    {
+      "date": "2024-12-29",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2024-12-29T23:05:00",
+      "last_timestamp": "2024-12-29T23:59:00"
+    },
+    {
+      "date": "2024-12-30",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2024-12-30T00:00:00",
+      "last_timestamp": "2024-12-30T23:59:00"
+    },
+    {
+      "date": "2024-12-31",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2024-12-31T00:00:00",
+      "last_timestamp": "2024-12-31T21:57:00"
+    },
+    {
+      "date": "2025-01-01",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-01-01T23:05:00",
+      "last_timestamp": "2025-01-01T23:59:00"
+    },
+    {
+      "date": "2025-01-02",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-02T00:00:00",
+      "last_timestamp": "2025-01-02T23:59:00"
+    },
+    {
+      "date": "2025-01-03",
+      "records": 1256,
+      "valid_records": 1256,
+      "first_timestamp": "2025-01-03T00:00:00",
+      "last_timestamp": "2025-01-03T21:57:00"
+    },
+    {
+      "date": "2025-01-05",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-01-05T23:05:00",
+      "last_timestamp": "2025-01-05T23:59:00"
+    },
+    {
+      "date": "2025-01-06",
+      "records": 1373,
+      "valid_records": 1373,
+      "first_timestamp": "2025-01-06T00:00:00",
+      "last_timestamp": "2025-01-06T23:59:00"
+    },
+    {
+      "date": "2025-01-07",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-01-07T00:00:00",
+      "last_timestamp": "2025-01-07T23:59:00"
+    },
+    {
+      "date": "2025-01-08",
+      "records": 1367,
+      "valid_records": 1367,
+      "flat_candles": 1,
+      "first_timestamp": "2025-01-08T00:00:00",
+      "last_timestamp": "2025-01-08T23:59:00"
+    },
+    {
+      "date": "2025-01-09",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-09T00:00:00",
+      "last_timestamp": "2025-01-09T23:59:00"
+    },
+    {
+      "date": "2025-01-10",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-01-10T00:00:00",
+      "last_timestamp": "2025-01-10T21:57:00"
+    },
+    {
+      "date": "2025-01-12",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-01-12T23:05:00",
+      "last_timestamp": "2025-01-12T23:59:00"
+    },
+    {
+      "date": "2025-01-13",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-13T00:00:00",
+      "last_timestamp": "2025-01-13T23:59:00"
+    },
+    {
+      "date": "2025-01-14",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-14T00:00:00",
+      "last_timestamp": "2025-01-14T23:59:00"
+    },
+    {
+      "date": "2025-01-15",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-15T00:00:00",
+      "last_timestamp": "2025-01-15T23:59:00"
+    },
+    {
+      "date": "2025-01-16",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-16T00:00:00",
+      "last_timestamp": "2025-01-16T23:59:00"
+    },
+    {
+      "date": "2025-01-17",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-01-17T00:00:00",
+      "last_timestamp": "2025-01-17T21:57:00"
+    },
+    {
+      "date": "2025-01-19",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-01-19T23:05:00",
+      "last_timestamp": "2025-01-19T23:59:00"
+    },
+    {
+      "date": "2025-01-20",
+      "records": 1207,
+      "valid_records": 1207,
+      "first_timestamp": "2025-01-20T00:00:00",
+      "last_timestamp": "2025-01-20T23:59:00"
+    },
+    {
+      "date": "2025-01-21",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-01-21T00:00:00",
+      "last_timestamp": "2025-01-21T23:59:00"
+    },
+    {
+      "date": "2025-01-22",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2025-01-22T00:00:00",
+      "last_timestamp": "2025-01-22T23:59:00"
+    },
+    {
+      "date": "2025-01-23",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-23T00:00:00",
+      "last_timestamp": "2025-01-23T23:59:00"
+    },
+    {
+      "date": "2025-01-24",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-01-24T00:00:00",
+      "last_timestamp": "2025-01-24T21:57:00"
+    },
+    {
+      "date": "2025-01-26",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-01-26T23:05:00",
+      "last_timestamp": "2025-01-26T23:59:00"
+    },
+    {
+      "date": "2025-01-27",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-27T00:00:00",
+      "last_timestamp": "2025-01-27T23:59:00"
+    },
+    {
+      "date": "2025-01-28",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-28T00:00:00",
+      "last_timestamp": "2025-01-28T23:59:00"
+    },
+    {
+      "date": "2025-01-29",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-01-29T00:00:00",
+      "last_timestamp": "2025-01-29T23:59:00"
+    },
+    {
+      "date": "2025-01-30",
+      "records": 1372,
+      "valid_records": 1372,
+      "first_timestamp": "2025-01-30T00:00:00",
+      "last_timestamp": "2025-01-30T23:59:00"
+    },
+    {
+      "date": "2025-01-31",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-01-31T00:00:00",
+      "last_timestamp": "2025-01-31T21:57:00"
+    },
+    {
+      "date": "2025-02-02",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-02-02T23:05:00",
+      "last_timestamp": "2025-02-02T23:59:00"
+    },
+    {
+      "date": "2025-02-03",
+      "records": 1375,
+      "valid_records": 1375,
+      "flat_candles": 1,
+      "first_timestamp": "2025-02-03T00:00:00",
+      "last_timestamp": "2025-02-03T23:59:00"
+    },
+    {
+      "date": "2025-02-04",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-04T00:00:00",
+      "last_timestamp": "2025-02-04T23:59:00"
+    },
+    {
+      "date": "2025-02-05",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-02-05T00:00:00",
+      "last_timestamp": "2025-02-05T23:59:00"
+    },
+    {
+      "date": "2025-02-06",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-06T00:00:00",
+      "last_timestamp": "2025-02-06T23:59:00"
+    },
+    {
+      "date": "2025-02-07",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-02-07T00:00:00",
+      "last_timestamp": "2025-02-07T21:57:00"
+    },
+    {
+      "date": "2025-02-09",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-02-09T23:05:00",
+      "last_timestamp": "2025-02-09T23:59:00"
+    },
+    {
+      "date": "2025-02-10",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-10T00:00:00",
+      "last_timestamp": "2025-02-10T23:59:00"
+    },
+    {
+      "date": "2025-02-11",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-11T00:00:00",
+      "last_timestamp": "2025-02-11T23:59:00"
+    },
+    {
+      "date": "2025-02-12",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-12T00:00:00",
+      "last_timestamp": "2025-02-12T23:59:00"
+    },
+    {
+      "date": "2025-02-13",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-13T00:00:00",
+      "last_timestamp": "2025-02-13T23:59:00"
+    },
+    {
+      "date": "2025-02-14",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-02-14T00:00:00",
+      "last_timestamp": "2025-02-14T21:57:00"
+    },
+    {
+      "date": "2025-02-16",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-02-16T23:05:00",
+      "last_timestamp": "2025-02-16T23:59:00"
+    },
+    {
+      "date": "2025-02-17",
+      "records": 1210,
+      "valid_records": 1210,
+      "first_timestamp": "2025-02-17T00:00:00",
+      "last_timestamp": "2025-02-17T23:59:00"
+    },
+    {
+      "date": "2025-02-18",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2025-02-18T00:00:00",
+      "last_timestamp": "2025-02-18T23:59:00"
+    },
+    {
+      "date": "2025-02-19",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-19T00:00:00",
+      "last_timestamp": "2025-02-19T23:59:00"
+    },
+    {
+      "date": "2025-02-20",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-02-20T00:00:00",
+      "last_timestamp": "2025-02-20T23:59:00"
+    },
+    {
+      "date": "2025-02-21",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-02-21T00:00:00",
+      "last_timestamp": "2025-02-21T21:57:00"
+    },
+    {
+      "date": "2025-02-23",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-02-23T23:05:00",
+      "last_timestamp": "2025-02-23T23:59:00"
+    },
+    {
+      "date": "2025-02-24",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-24T00:00:00",
+      "last_timestamp": "2025-02-24T23:59:00"
+    },
+    {
+      "date": "2025-02-25",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-25T00:00:00",
+      "last_timestamp": "2025-02-25T23:59:00"
+    },
+    {
+      "date": "2025-02-26",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-26T00:00:00",
+      "last_timestamp": "2025-02-26T23:59:00"
+    },
+    {
+      "date": "2025-02-27",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-02-27T00:00:00",
+      "last_timestamp": "2025-02-27T23:59:00"
+    },
+    {
+      "date": "2025-02-28",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-02-28T00:00:00",
+      "last_timestamp": "2025-02-28T21:57:00"
+    },
+    {
+      "date": "2025-03-02",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2025-03-02T23:05:00",
+      "last_timestamp": "2025-03-02T23:59:00"
+    },
+    {
+      "date": "2025-03-03",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-03T00:00:00",
+      "last_timestamp": "2025-03-03T23:59:00"
+    },
+    {
+      "date": "2025-03-04",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-04T00:00:00",
+      "last_timestamp": "2025-03-04T23:59:00"
+    },
+    {
+      "date": "2025-03-05",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-05T00:00:00",
+      "last_timestamp": "2025-03-05T23:59:00"
+    },
+    {
+      "date": "2025-03-06",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-06T00:00:00",
+      "last_timestamp": "2025-03-06T23:59:00"
+    },
+    {
+      "date": "2025-03-07",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-03-07T00:00:00",
+      "last_timestamp": "2025-03-07T21:57:00"
+    },
+    {
+      "date": "2025-03-09",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-03-09T22:05:00",
+      "last_timestamp": "2025-03-09T23:59:00"
+    },
+    {
+      "date": "2025-03-10",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-10T00:00:00",
+      "last_timestamp": "2025-03-10T23:59:00"
+    },
+    {
+      "date": "2025-03-11",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-11T00:00:00",
+      "last_timestamp": "2025-03-11T23:59:00"
+    },
+    {
+      "date": "2025-03-12",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-12T00:00:00",
+      "last_timestamp": "2025-03-12T23:59:00"
+    },
+    {
+      "date": "2025-03-13",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-13T00:00:00",
+      "last_timestamp": "2025-03-13T23:59:00"
+    },
+    {
+      "date": "2025-03-14",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-03-14T00:00:00",
+      "last_timestamp": "2025-03-14T20:57:00"
+    },
+    {
+      "date": "2025-03-16",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-03-16T22:05:00",
+      "last_timestamp": "2025-03-16T23:59:00"
+    },
+    {
+      "date": "2025-03-17",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-17T00:00:00",
+      "last_timestamp": "2025-03-17T23:59:00"
+    },
+    {
+      "date": "2025-03-18",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-18T00:00:00",
+      "last_timestamp": "2025-03-18T23:59:00"
+    },
+    {
+      "date": "2025-03-19",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-19T00:00:00",
+      "last_timestamp": "2025-03-19T23:59:00"
+    },
+    {
+      "date": "2025-03-20",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-20T00:00:00",
+      "last_timestamp": "2025-03-20T23:59:00"
+    },
+    {
+      "date": "2025-03-21",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-03-21T00:00:00",
+      "last_timestamp": "2025-03-21T20:57:00"
+    },
+    {
+      "date": "2025-03-23",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-03-23T22:05:00",
+      "last_timestamp": "2025-03-23T23:59:00"
+    },
+    {
+      "date": "2025-03-24",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-24T00:00:00",
+      "last_timestamp": "2025-03-24T23:59:00"
+    },
+    {
+      "date": "2025-03-25",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-25T00:00:00",
+      "last_timestamp": "2025-03-25T23:59:00"
+    },
+    {
+      "date": "2025-03-26",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-26T00:00:00",
+      "last_timestamp": "2025-03-26T23:59:00"
+    },
+    {
+      "date": "2025-03-27",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2025-03-27T00:00:00",
+      "last_timestamp": "2025-03-27T23:59:00"
+    },
+    {
+      "date": "2025-03-28",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-03-28T00:00:00",
+      "last_timestamp": "2025-03-28T20:57:00"
+    },
+    {
+      "date": "2025-03-30",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-03-30T22:05:00",
+      "last_timestamp": "2025-03-30T23:59:00"
+    },
+    {
+      "date": "2025-03-31",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-03-31T00:00:00",
+      "last_timestamp": "2025-03-31T23:59:00"
+    },
+    {
+      "date": "2025-04-01",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-01T00:00:00",
+      "last_timestamp": "2025-04-01T23:59:00"
+    },
+    {
+      "date": "2025-04-02",
+      "records": 1374,
+      "valid_records": 1374,
+      "first_timestamp": "2025-04-02T00:00:00",
+      "last_timestamp": "2025-04-02T23:59:00"
+    },
+    {
+      "date": "2025-04-03",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-03T00:00:00",
+      "last_timestamp": "2025-04-03T23:59:00"
+    },
+    {
+      "date": "2025-04-04",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-04-04T00:00:00",
+      "last_timestamp": "2025-04-04T20:57:00"
+    },
+    {
+      "date": "2025-04-06",
+      "records": 107,
+      "valid_records": 107,
+      "first_timestamp": "2025-04-06T22:13:00",
+      "last_timestamp": "2025-04-06T23:59:00"
+    },
+    {
+      "date": "2025-04-07",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-07T00:00:00",
+      "last_timestamp": "2025-04-07T23:59:00"
+    },
+    {
+      "date": "2025-04-08",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-08T00:00:00",
+      "last_timestamp": "2025-04-08T23:59:00"
+    },
+    {
+      "date": "2025-04-09",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-09T00:00:00",
+      "last_timestamp": "2025-04-09T23:59:00"
+    },
+    {
+      "date": "2025-04-10",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-10T00:00:00",
+      "last_timestamp": "2025-04-10T23:59:00"
+    },
+    {
+      "date": "2025-04-11",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-04-11T00:00:00",
+      "last_timestamp": "2025-04-11T20:57:00"
+    },
+    {
+      "date": "2025-04-13",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-04-13T22:05:00",
+      "last_timestamp": "2025-04-13T23:59:00"
+    },
+    {
+      "date": "2025-04-14",
+      "records": 1356,
+      "valid_records": 1356,
+      "first_timestamp": "2025-04-14T00:00:00",
+      "last_timestamp": "2025-04-14T23:59:00"
+    },
+    {
+      "date": "2025-04-15",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-15T00:00:00",
+      "last_timestamp": "2025-04-15T23:59:00"
+    },
+    {
+      "date": "2025-04-16",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-16T00:00:00",
+      "last_timestamp": "2025-04-16T23:59:00"
+    },
+    {
+      "date": "2025-04-17",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-04-17T00:00:00",
+      "last_timestamp": "2025-04-17T20:57:00"
+    },
+    {
+      "date": "2025-04-20",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-04-20T22:05:00",
+      "last_timestamp": "2025-04-20T23:59:00"
+    },
+    {
+      "date": "2025-04-21",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-21T00:00:00",
+      "last_timestamp": "2025-04-21T23:59:00"
+    },
+    {
+      "date": "2025-04-22",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-04-22T00:00:00",
+      "last_timestamp": "2025-04-22T23:59:00"
+    },
+    {
+      "date": "2025-04-23",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-23T00:00:00",
+      "last_timestamp": "2025-04-23T23:59:00"
+    },
+    {
+      "date": "2025-04-24",
+      "records": 1358,
+      "valid_records": 1358,
+      "first_timestamp": "2025-04-24T00:00:00",
+      "last_timestamp": "2025-04-24T23:59:00"
+    },
+    {
+      "date": "2025-04-25",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-04-25T00:00:00",
+      "last_timestamp": "2025-04-25T20:57:00"
+    },
+    {
+      "date": "2025-04-27",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-04-27T22:05:00",
+      "last_timestamp": "2025-04-27T23:59:00"
+    },
+    {
+      "date": "2025-04-28",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-28T00:00:00",
+      "last_timestamp": "2025-04-28T23:59:00"
+    },
+    {
+      "date": "2025-04-29",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-04-29T00:00:00",
+      "last_timestamp": "2025-04-29T23:59:00"
+    },
+    {
+      "date": "2025-04-30",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2025-04-30T00:00:00",
+      "last_timestamp": "2025-04-30T23:59:00"
+    },
+    {
+      "date": "2025-05-01",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-01T00:00:00",
+      "last_timestamp": "2025-05-01T23:59:00"
+    },
+    {
+      "date": "2025-05-02",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-05-02T00:00:00",
+      "last_timestamp": "2025-05-02T20:57:00"
+    },
+    {
+      "date": "2025-05-04",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-05-04T22:05:00",
+      "last_timestamp": "2025-05-04T23:59:00"
+    },
+    {
+      "date": "2025-05-05",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-05T00:00:00",
+      "last_timestamp": "2025-05-05T23:59:00"
+    },
+    {
+      "date": "2025-05-06",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2025-05-06T00:00:00",
+      "last_timestamp": "2025-05-06T23:59:00"
+    },
+    {
+      "date": "2025-05-07",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-07T00:00:00",
+      "last_timestamp": "2025-05-07T23:59:00"
+    },
+    {
+      "date": "2025-05-08",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-08T00:00:00",
+      "last_timestamp": "2025-05-08T23:59:00"
+    },
+    {
+      "date": "2025-05-09",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-05-09T00:00:00",
+      "last_timestamp": "2025-05-09T20:57:00"
+    },
+    {
+      "date": "2025-05-11",
+      "records": 111,
+      "valid_records": 111,
+      "first_timestamp": "2025-05-11T22:09:00",
+      "last_timestamp": "2025-05-11T23:59:00"
+    },
+    {
+      "date": "2025-05-12",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-12T00:00:00",
+      "last_timestamp": "2025-05-12T23:59:00"
+    },
+    {
+      "date": "2025-05-13",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-13T00:00:00",
+      "last_timestamp": "2025-05-13T23:59:00"
+    },
+    {
+      "date": "2025-05-14",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-05-14T00:00:00",
+      "last_timestamp": "2025-05-14T23:59:00"
+    },
+    {
+      "date": "2025-05-15",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-15T00:00:00",
+      "last_timestamp": "2025-05-15T23:59:00"
+    },
+    {
+      "date": "2025-05-16",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-05-16T00:00:00",
+      "last_timestamp": "2025-05-16T20:57:00"
+    },
+    {
+      "date": "2025-05-18",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-05-18T22:05:00",
+      "last_timestamp": "2025-05-18T23:59:00"
+    },
+    {
+      "date": "2025-05-19",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-19T00:00:00",
+      "last_timestamp": "2025-05-19T23:59:00"
+    },
+    {
+      "date": "2025-05-20",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-20T00:00:00",
+      "last_timestamp": "2025-05-20T23:59:00"
+    },
+    {
+      "date": "2025-05-21",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-21T00:00:00",
+      "last_timestamp": "2025-05-21T23:59:00"
+    },
+    {
+      "date": "2025-05-22",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-22T00:00:00",
+      "last_timestamp": "2025-05-22T23:59:00"
+    },
+    {
+      "date": "2025-05-23",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-05-23T00:00:00",
+      "last_timestamp": "2025-05-23T20:57:00"
+    },
+    {
+      "date": "2025-05-25",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-05-25T22:05:00",
+      "last_timestamp": "2025-05-25T23:59:00"
+    },
+    {
+      "date": "2025-05-26",
+      "records": 1210,
+      "valid_records": 1210,
+      "first_timestamp": "2025-05-26T00:00:00",
+      "last_timestamp": "2025-05-26T23:59:00"
+    },
+    {
+      "date": "2025-05-27",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-27T00:00:00",
+      "last_timestamp": "2025-05-27T23:59:00"
+    },
+    {
+      "date": "2025-05-28",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-28T00:00:00",
+      "last_timestamp": "2025-05-28T23:59:00"
+    },
+    {
+      "date": "2025-05-29",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-05-29T00:00:00",
+      "last_timestamp": "2025-05-29T23:59:00"
+    },
+    {
+      "date": "2025-05-30",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-05-30T00:00:00",
+      "last_timestamp": "2025-05-30T20:57:00"
+    },
+    {
+      "date": "2025-06-01",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-06-01T22:05:00",
+      "last_timestamp": "2025-06-01T23:59:00"
+    },
+    {
+      "date": "2025-06-02",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-06-02T00:00:00",
+      "last_timestamp": "2025-06-02T23:59:00"
+    },
+    {
+      "date": "2025-06-03",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-06-03T00:00:00",
+      "last_timestamp": "2025-06-03T23:59:00"
+    },
+    {
+      "date": "2025-06-04",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-06-04T00:00:00",
+      "last_timestamp": "2025-06-04T23:59:00"
+    },
+    {
+      "date": "2025-06-05",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-06-05T00:00:00",
+      "last_timestamp": "2025-06-05T23:59:00"
+    },
+    {
+      "date": "2025-06-06",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-06-06T00:00:00",
+      "last_timestamp": "2025-06-06T20:57:00"
+    },
+    {
+      "date": "2025-06-08",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-06-08T22:05:00",
+      "last_timestamp": "2025-06-08T23:59:00"
+    },
+    {
+      "date": "2025-06-09",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-09T00:00:00",
+      "last_timestamp": "2025-06-09T23:59:00"
+    },
+    {
+      "date": "2025-06-10",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-10T00:00:00",
+      "last_timestamp": "2025-06-10T23:59:00"
+    },
+    {
+      "date": "2025-06-11",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-11T00:00:00",
+      "last_timestamp": "2025-06-11T23:59:00"
+    },
+    {
+      "date": "2025-06-12",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-12T00:00:00",
+      "last_timestamp": "2025-06-12T23:59:00"
+    },
+    {
+      "date": "2025-06-13",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-06-13T00:00:00",
+      "last_timestamp": "2025-06-13T20:57:00"
+    },
+    {
+      "date": "2025-06-15",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-06-15T22:05:00",
+      "last_timestamp": "2025-06-15T23:59:00"
+    },
+    {
+      "date": "2025-06-16",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-16T00:00:00",
+      "last_timestamp": "2025-06-16T23:59:00"
+    },
+    {
+      "date": "2025-06-17",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-17T00:00:00",
+      "last_timestamp": "2025-06-17T23:59:00"
+    },
+    {
+      "date": "2025-06-18",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-18T00:00:00",
+      "last_timestamp": "2025-06-18T23:59:00"
+    },
+    {
+      "date": "2025-06-19",
+      "records": 1153,
+      "valid_records": 1153,
+      "first_timestamp": "2025-06-19T00:00:00",
+      "last_timestamp": "2025-06-19T23:59:00"
+    },
+    {
+      "date": "2025-06-20",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-06-20T00:00:00",
+      "last_timestamp": "2025-06-20T20:57:00"
+    },
+    {
+      "date": "2025-06-22",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-06-22T22:05:00",
+      "last_timestamp": "2025-06-22T23:59:00"
+    },
+    {
+      "date": "2025-06-23",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-23T00:00:00",
+      "last_timestamp": "2025-06-23T23:59:00"
+    },
+    {
+      "date": "2025-06-24",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-24T00:00:00",
+      "last_timestamp": "2025-06-24T23:59:00"
+    },
+    {
+      "date": "2025-06-25",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-25T00:00:00",
+      "last_timestamp": "2025-06-25T23:59:00"
+    },
+    {
+      "date": "2025-06-26",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-26T00:00:00",
+      "last_timestamp": "2025-06-26T23:59:00"
+    },
+    {
+      "date": "2025-06-27",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-06-27T00:00:00",
+      "last_timestamp": "2025-06-27T20:57:00"
+    },
+    {
+      "date": "2025-06-29",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-06-29T22:05:00",
+      "last_timestamp": "2025-06-29T23:59:00"
+    },
+    {
+      "date": "2025-06-30",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-06-30T00:00:00",
+      "last_timestamp": "2025-06-30T23:59:00"
+    },
+    {
+      "date": "2025-07-01",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-01T00:00:00",
+      "last_timestamp": "2025-07-01T23:59:00"
+    },
+    {
+      "date": "2025-07-02",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-02T00:00:00",
+      "last_timestamp": "2025-07-02T23:59:00"
+    },
+    {
+      "date": "2025-07-03",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-03T00:00:00",
+      "last_timestamp": "2025-07-03T23:59:00"
+    },
+    {
+      "date": "2025-07-04",
+      "records": 1005,
+      "valid_records": 1005,
+      "first_timestamp": "2025-07-04T00:00:00",
+      "last_timestamp": "2025-07-04T16:44:00"
+    },
+    {
+      "date": "2025-07-06",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-07-06T22:05:00",
+      "last_timestamp": "2025-07-06T23:59:00"
+    },
+    {
+      "date": "2025-07-07",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-07T00:00:00",
+      "last_timestamp": "2025-07-07T23:59:00"
+    },
+    {
+      "date": "2025-07-08",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-08T00:00:00",
+      "last_timestamp": "2025-07-08T23:59:00"
+    },
+    {
+      "date": "2025-07-09",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-09T00:00:00",
+      "last_timestamp": "2025-07-09T23:59:00"
+    },
+    {
+      "date": "2025-07-10",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-10T00:00:00",
+      "last_timestamp": "2025-07-10T23:59:00"
+    },
+    {
+      "date": "2025-07-11",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-07-11T00:00:00",
+      "last_timestamp": "2025-07-11T20:57:00"
+    },
+    {
+      "date": "2025-07-13",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-07-13T22:05:00",
+      "last_timestamp": "2025-07-13T23:59:00"
+    },
+    {
+      "date": "2025-07-14",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-14T00:00:00",
+      "last_timestamp": "2025-07-14T23:59:00"
+    },
+    {
+      "date": "2025-07-15",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-15T00:00:00",
+      "last_timestamp": "2025-07-15T23:59:00"
+    },
+    {
+      "date": "2025-07-16",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-16T00:00:00",
+      "last_timestamp": "2025-07-16T23:59:00"
+    },
+    {
+      "date": "2025-07-17",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-17T00:00:00",
+      "last_timestamp": "2025-07-17T23:59:00"
+    },
+    {
+      "date": "2025-07-18",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-07-18T00:00:00",
+      "last_timestamp": "2025-07-18T20:57:00"
+    },
+    {
+      "date": "2025-07-20",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-07-20T22:05:00",
+      "last_timestamp": "2025-07-20T23:59:00"
+    },
+    {
+      "date": "2025-07-21",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-21T00:00:00",
+      "last_timestamp": "2025-07-21T23:59:00"
+    },
+    {
+      "date": "2025-07-22",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-22T00:00:00",
+      "last_timestamp": "2025-07-22T23:59:00"
+    },
+    {
+      "date": "2025-07-23",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-23T00:00:00",
+      "last_timestamp": "2025-07-23T23:59:00"
+    },
+    {
+      "date": "2025-07-24",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-24T00:00:00",
+      "last_timestamp": "2025-07-24T23:59:00"
+    },
+    {
+      "date": "2025-07-25",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-07-25T00:00:00",
+      "last_timestamp": "2025-07-25T20:57:00"
+    },
+    {
+      "date": "2025-07-27",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-07-27T22:05:00",
+      "last_timestamp": "2025-07-27T23:59:00"
+    },
+    {
+      "date": "2025-07-28",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-28T00:00:00",
+      "last_timestamp": "2025-07-28T23:59:00"
+    },
+    {
+      "date": "2025-07-29",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-29T00:00:00",
+      "last_timestamp": "2025-07-29T23:59:00"
+    },
+    {
+      "date": "2025-07-30",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-30T00:00:00",
+      "last_timestamp": "2025-07-30T23:59:00"
+    },
+    {
+      "date": "2025-07-31",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-07-31T00:00:00",
+      "last_timestamp": "2025-07-31T23:59:00"
+    },
+    {
+      "date": "2025-08-01",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-08-01T00:00:00",
+      "last_timestamp": "2025-08-01T20:57:00"
+    },
+    {
+      "date": "2025-08-03",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-08-03T22:05:00",
+      "last_timestamp": "2025-08-03T23:59:00"
+    },
+    {
+      "date": "2025-08-04",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-04T00:00:00",
+      "last_timestamp": "2025-08-04T23:59:00"
+    },
+    {
+      "date": "2025-08-05",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-05T00:00:00",
+      "last_timestamp": "2025-08-05T23:59:00"
+    },
+    {
+      "date": "2025-08-06",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-06T00:00:00",
+      "last_timestamp": "2025-08-06T23:59:00"
+    },
+    {
+      "date": "2025-08-07",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-07T00:00:00",
+      "last_timestamp": "2025-08-07T23:59:00"
+    },
+    {
+      "date": "2025-08-08",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-08-08T00:00:00",
+      "last_timestamp": "2025-08-08T20:57:00"
+    },
+    {
+      "date": "2025-08-10",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-08-10T22:05:00",
+      "last_timestamp": "2025-08-10T23:59:00"
+    },
+    {
+      "date": "2025-08-11",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-11T00:00:00",
+      "last_timestamp": "2025-08-11T23:59:00"
+    },
+    {
+      "date": "2025-08-12",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-12T00:00:00",
+      "last_timestamp": "2025-08-12T23:59:00"
+    },
+    {
+      "date": "2025-08-13",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-13T00:00:00",
+      "last_timestamp": "2025-08-13T23:59:00"
+    },
+    {
+      "date": "2025-08-14",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-14T00:00:00",
+      "last_timestamp": "2025-08-14T23:59:00"
+    },
+    {
+      "date": "2025-08-15",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-08-15T00:00:00",
+      "last_timestamp": "2025-08-15T20:57:00"
+    },
+    {
+      "date": "2025-08-17",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-08-17T22:05:00",
+      "last_timestamp": "2025-08-17T23:59:00"
+    },
+    {
+      "date": "2025-08-18",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-18T00:00:00",
+      "last_timestamp": "2025-08-18T23:59:00"
+    },
+    {
+      "date": "2025-08-19",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-19T00:00:00",
+      "last_timestamp": "2025-08-19T23:59:00"
+    },
+    {
+      "date": "2025-08-20",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-20T00:00:00",
+      "last_timestamp": "2025-08-20T23:59:00"
+    },
+    {
+      "date": "2025-08-21",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-21T00:00:00",
+      "last_timestamp": "2025-08-21T23:59:00"
+    },
+    {
+      "date": "2025-08-22",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-08-22T00:00:00",
+      "last_timestamp": "2025-08-22T20:57:00"
+    },
+    {
+      "date": "2025-08-24",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-08-24T22:05:00",
+      "last_timestamp": "2025-08-24T23:59:00"
+    },
+    {
+      "date": "2025-08-25",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-25T00:00:00",
+      "last_timestamp": "2025-08-25T23:59:00"
+    },
+    {
+      "date": "2025-08-26",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-26T00:00:00",
+      "last_timestamp": "2025-08-26T23:59:00"
+    },
+    {
+      "date": "2025-08-27",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-27T00:00:00",
+      "last_timestamp": "2025-08-27T23:59:00"
+    },
+    {
+      "date": "2025-08-28",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-08-28T00:00:00",
+      "last_timestamp": "2025-08-28T23:59:00"
+    },
+    {
+      "date": "2025-08-29",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-08-29T00:00:00",
+      "last_timestamp": "2025-08-29T20:57:00"
+    },
+    {
+      "date": "2025-08-31",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-08-31T22:05:00",
+      "last_timestamp": "2025-08-31T23:59:00"
+    },
+    {
+      "date": "2025-09-01",
+      "records": 1213,
+      "valid_records": 1213,
+      "first_timestamp": "2025-09-01T00:00:00",
+      "last_timestamp": "2025-09-01T23:59:00"
+    },
+    {
+      "date": "2025-09-02",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-02T00:00:00",
+      "last_timestamp": "2025-09-02T23:59:00"
+    },
+    {
+      "date": "2025-09-03",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-03T00:00:00",
+      "last_timestamp": "2025-09-03T23:59:00"
+    },
+    {
+      "date": "2025-09-04",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-04T00:00:00",
+      "last_timestamp": "2025-09-04T23:59:00"
+    },
+    {
+      "date": "2025-09-05",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-09-05T00:00:00",
+      "last_timestamp": "2025-09-05T20:57:00"
+    },
+    {
+      "date": "2025-09-07",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-09-07T22:05:00",
+      "last_timestamp": "2025-09-07T23:59:00"
+    },
+    {
+      "date": "2025-09-08",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-08T00:00:00",
+      "last_timestamp": "2025-09-08T23:59:00"
+    },
+    {
+      "date": "2025-09-09",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-09T00:00:00",
+      "last_timestamp": "2025-09-09T23:59:00"
+    },
+    {
+      "date": "2025-09-10",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-10T00:00:00",
+      "last_timestamp": "2025-09-10T23:59:00"
+    },
+    {
+      "date": "2025-09-11",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-11T00:00:00",
+      "last_timestamp": "2025-09-11T23:59:00"
+    },
+    {
+      "date": "2025-09-12",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-09-12T00:00:00",
+      "last_timestamp": "2025-09-12T20:57:00"
+    },
+    {
+      "date": "2025-09-14",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-09-14T22:05:00",
+      "last_timestamp": "2025-09-14T23:59:00"
+    },
+    {
+      "date": "2025-09-15",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-15T00:00:00",
+      "last_timestamp": "2025-09-15T23:59:00"
+    },
+    {
+      "date": "2025-09-16",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-16T00:00:00",
+      "last_timestamp": "2025-09-16T23:59:00"
+    },
+    {
+      "date": "2025-09-17",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-17T00:00:00",
+      "last_timestamp": "2025-09-17T23:59:00"
+    },
+    {
+      "date": "2025-09-18",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-18T00:00:00",
+      "last_timestamp": "2025-09-18T23:59:00"
+    },
+    {
+      "date": "2025-09-19",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-09-19T00:00:00",
+      "last_timestamp": "2025-09-19T20:57:00"
+    },
+    {
+      "date": "2025-09-21",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-09-21T22:05:00",
+      "last_timestamp": "2025-09-21T23:59:00"
+    },
+    {
+      "date": "2025-09-22",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-22T00:00:00",
+      "last_timestamp": "2025-09-22T23:59:00"
+    },
+    {
+      "date": "2025-09-23",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-23T00:00:00",
+      "last_timestamp": "2025-09-23T23:59:00"
+    },
+    {
+      "date": "2025-09-24",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-24T00:00:00",
+      "last_timestamp": "2025-09-24T23:59:00"
+    },
+    {
+      "date": "2025-09-25",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-25T00:00:00",
+      "last_timestamp": "2025-09-25T23:59:00"
+    },
+    {
+      "date": "2025-09-26",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-09-26T00:00:00",
+      "last_timestamp": "2025-09-26T20:57:00"
+    },
+    {
+      "date": "2025-09-28",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-09-28T22:05:00",
+      "last_timestamp": "2025-09-28T23:59:00"
+    },
+    {
+      "date": "2025-09-29",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-29T00:00:00",
+      "last_timestamp": "2025-09-29T23:59:00"
+    },
+    {
+      "date": "2025-09-30",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-09-30T00:00:00",
+      "last_timestamp": "2025-09-30T23:59:00"
+    },
+    {
+      "date": "2025-10-01",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-01T00:00:00",
+      "last_timestamp": "2025-10-01T23:59:00"
+    },
+    {
+      "date": "2025-10-02",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-02T00:00:00",
+      "last_timestamp": "2025-10-02T23:59:00"
+    },
+    {
+      "date": "2025-10-03",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-10-03T00:00:00",
+      "last_timestamp": "2025-10-03T20:57:00"
+    },
+    {
+      "date": "2025-10-05",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-10-05T22:05:00",
+      "last_timestamp": "2025-10-05T23:59:00"
+    },
+    {
+      "date": "2025-10-06",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-06T00:00:00",
+      "last_timestamp": "2025-10-06T23:59:00"
+    },
+    {
+      "date": "2025-10-07",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-07T00:00:00",
+      "last_timestamp": "2025-10-07T23:59:00"
+    },
+    {
+      "date": "2025-10-08",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-08T00:00:00",
+      "last_timestamp": "2025-10-08T23:59:00"
+    },
+    {
+      "date": "2025-10-09",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-09T00:00:00",
+      "last_timestamp": "2025-10-09T23:59:00"
+    },
+    {
+      "date": "2025-10-10",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-10-10T00:00:00",
+      "last_timestamp": "2025-10-10T20:57:00"
+    },
+    {
+      "date": "2025-10-12",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-10-12T22:05:00",
+      "last_timestamp": "2025-10-12T23:59:00"
+    },
+    {
+      "date": "2025-10-13",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-13T00:00:00",
+      "last_timestamp": "2025-10-13T23:59:00"
+    },
+    {
+      "date": "2025-10-14",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-14T00:00:00",
+      "last_timestamp": "2025-10-14T23:59:00"
+    },
+    {
+      "date": "2025-10-15",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-15T00:00:00",
+      "last_timestamp": "2025-10-15T23:59:00"
+    },
+    {
+      "date": "2025-10-16",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-16T00:00:00",
+      "last_timestamp": "2025-10-16T23:59:00"
+    },
+    {
+      "date": "2025-10-17",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-10-17T00:00:00",
+      "last_timestamp": "2025-10-17T20:57:00"
+    },
+    {
+      "date": "2025-10-19",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-10-19T22:05:00",
+      "last_timestamp": "2025-10-19T23:59:00"
+    },
+    {
+      "date": "2025-10-20",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-20T00:00:00",
+      "last_timestamp": "2025-10-20T23:59:00"
+    },
+    {
+      "date": "2025-10-21",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-21T00:00:00",
+      "last_timestamp": "2025-10-21T23:59:00"
+    },
+    {
+      "date": "2025-10-22",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-22T00:00:00",
+      "last_timestamp": "2025-10-22T23:59:00"
+    },
+    {
+      "date": "2025-10-23",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-23T00:00:00",
+      "last_timestamp": "2025-10-23T23:59:00"
+    },
+    {
+      "date": "2025-10-24",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-10-24T00:00:00",
+      "last_timestamp": "2025-10-24T20:57:00"
+    },
+    {
+      "date": "2025-10-26",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2025-10-26T22:05:00",
+      "last_timestamp": "2025-10-26T23:59:00"
+    },
+    {
+      "date": "2025-10-27",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-27T00:00:00",
+      "last_timestamp": "2025-10-27T23:59:00"
+    },
+    {
+      "date": "2025-10-28",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-28T00:00:00",
+      "last_timestamp": "2025-10-28T23:59:00"
+    },
+    {
+      "date": "2025-10-29",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-29T00:00:00",
+      "last_timestamp": "2025-10-29T23:59:00"
+    },
+    {
+      "date": "2025-10-30",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-10-30T00:00:00",
+      "last_timestamp": "2025-10-30T23:59:00"
+    },
+    {
+      "date": "2025-10-31",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2025-10-31T00:00:00",
+      "last_timestamp": "2025-10-31T20:57:00"
+    },
+    {
+      "date": "2025-11-02",
+      "records": 59,
+      "valid_records": 59,
+      "first_timestamp": "2025-11-02T23:01:00",
+      "last_timestamp": "2025-11-02T23:59:00"
+    },
+    {
+      "date": "2025-11-03",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-03T00:00:00",
+      "last_timestamp": "2025-11-03T23:59:00"
+    },
+    {
+      "date": "2025-11-04",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-04T00:00:00",
+      "last_timestamp": "2025-11-04T23:59:00"
+    },
+    {
+      "date": "2025-11-05",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-05T00:00:00",
+      "last_timestamp": "2025-11-05T23:59:00"
+    },
+    {
+      "date": "2025-11-06",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-06T00:00:00",
+      "last_timestamp": "2025-11-06T23:59:00"
+    },
+    {
+      "date": "2025-11-07",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-11-07T00:00:00",
+      "last_timestamp": "2025-11-07T21:57:00"
+    },
+    {
+      "date": "2025-11-09",
+      "records": 59,
+      "valid_records": 59,
+      "first_timestamp": "2025-11-09T23:01:00",
+      "last_timestamp": "2025-11-09T23:59:00"
+    },
+    {
+      "date": "2025-11-10",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-10T00:00:00",
+      "last_timestamp": "2025-11-10T23:59:00"
+    },
+    {
+      "date": "2025-11-11",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2025-11-11T00:00:00",
+      "last_timestamp": "2025-11-11T23:59:00"
+    },
+    {
+      "date": "2025-11-12",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-12T00:00:00",
+      "last_timestamp": "2025-11-12T23:59:00"
+    },
+    {
+      "date": "2025-11-13",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-13T00:00:00",
+      "last_timestamp": "2025-11-13T23:59:00"
+    },
+    {
+      "date": "2025-11-14",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-11-14T00:00:00",
+      "last_timestamp": "2025-11-14T21:57:00"
+    },
+    {
+      "date": "2025-11-16",
+      "records": 59,
+      "valid_records": 59,
+      "first_timestamp": "2025-11-16T23:01:00",
+      "last_timestamp": "2025-11-16T23:59:00"
+    },
+    {
+      "date": "2025-11-17",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-17T00:00:00",
+      "last_timestamp": "2025-11-17T23:59:00"
+    },
+    {
+      "date": "2025-11-18",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-18T00:00:00",
+      "last_timestamp": "2025-11-18T23:59:00"
+    },
+    {
+      "date": "2025-11-19",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-19T00:00:00",
+      "last_timestamp": "2025-11-19T23:59:00"
+    },
+    {
+      "date": "2025-11-20",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-20T00:00:00",
+      "last_timestamp": "2025-11-20T23:59:00"
+    },
+    {
+      "date": "2025-11-21",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-11-21T00:00:00",
+      "last_timestamp": "2025-11-21T21:57:00"
+    },
+    {
+      "date": "2025-11-23",
+      "records": 59,
+      "valid_records": 59,
+      "first_timestamp": "2025-11-23T23:01:00",
+      "last_timestamp": "2025-11-23T23:59:00"
+    },
+    {
+      "date": "2025-11-24",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-24T00:00:00",
+      "last_timestamp": "2025-11-24T23:59:00"
+    },
+    {
+      "date": "2025-11-25",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-25T00:00:00",
+      "last_timestamp": "2025-11-25T23:59:00"
+    },
+    {
+      "date": "2025-11-26",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-11-26T00:00:00",
+      "last_timestamp": "2025-11-26T23:59:00"
+    },
+    {
+      "date": "2025-11-27",
+      "records": 1229,
+      "valid_records": 1229,
+      "first_timestamp": "2025-11-27T00:00:00",
+      "last_timestamp": "2025-11-27T23:59:00"
+    },
+    {
+      "date": "2025-11-28",
+      "records": 1141,
+      "valid_records": 1141,
+      "flat_candles": 3,
+      "first_timestamp": "2025-11-28T00:00:00",
+      "last_timestamp": "2025-11-28T19:44:00"
+    },
+    {
+      "date": "2025-11-30",
+      "records": 53,
+      "valid_records": 53,
+      "first_timestamp": "2025-11-30T23:07:00",
+      "last_timestamp": "2025-11-30T23:59:00"
+    },
+    {
+      "date": "2025-12-01",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-01T00:00:00",
+      "last_timestamp": "2025-12-01T23:59:00"
+    },
+    {
+      "date": "2025-12-02",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-02T00:00:00",
+      "last_timestamp": "2025-12-02T23:59:00"
+    },
+    {
+      "date": "2025-12-03",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-03T00:00:00",
+      "last_timestamp": "2025-12-03T23:59:00"
+    },
+    {
+      "date": "2025-12-04",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-04T00:00:00",
+      "last_timestamp": "2025-12-04T23:59:00"
+    },
+    {
+      "date": "2025-12-05",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-12-05T00:00:00",
+      "last_timestamp": "2025-12-05T21:57:00"
+    },
+    {
+      "date": "2025-12-07",
+      "records": 29,
+      "valid_records": 29,
+      "flat_candles": 2,
+      "first_timestamp": "2025-12-07T23:07:00",
+      "last_timestamp": "2025-12-07T23:59:00"
+    },
+    {
+      "date": "2025-12-08",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-08T00:00:00",
+      "last_timestamp": "2025-12-08T23:59:00"
+    },
+    {
+      "date": "2025-12-09",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-09T00:00:00",
+      "last_timestamp": "2025-12-09T23:59:00"
+    },
+    {
+      "date": "2025-12-10",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-10T00:00:00",
+      "last_timestamp": "2025-12-10T23:59:00"
+    },
+    {
+      "date": "2025-12-11",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2025-12-11T00:00:00",
+      "last_timestamp": "2025-12-11T23:59:00"
+    },
+    {
+      "date": "2025-12-12",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-12-12T00:00:00",
+      "last_timestamp": "2025-12-12T21:57:00"
+    },
+    {
+      "date": "2025-12-14",
+      "records": 57,
+      "valid_records": 57,
+      "first_timestamp": "2025-12-14T23:03:00",
+      "last_timestamp": "2025-12-14T23:59:00"
+    },
+    {
+      "date": "2025-12-15",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-15T00:00:00",
+      "last_timestamp": "2025-12-15T23:59:00"
+    },
+    {
+      "date": "2025-12-16",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-16T00:00:00",
+      "last_timestamp": "2025-12-16T23:59:00"
+    },
+    {
+      "date": "2025-12-17",
+      "records": 1371,
+      "valid_records": 1371,
+      "first_timestamp": "2025-12-17T00:00:00",
+      "last_timestamp": "2025-12-17T23:59:00"
+    },
+    {
+      "date": "2025-12-18",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-12-18T00:00:00",
+      "last_timestamp": "2025-12-18T23:59:00"
+    },
+    {
+      "date": "2025-12-19",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-12-19T00:00:00",
+      "last_timestamp": "2025-12-19T21:57:00"
+    },
+    {
+      "date": "2025-12-21",
+      "records": 56,
+      "valid_records": 56,
+      "first_timestamp": "2025-12-21T23:04:00",
+      "last_timestamp": "2025-12-21T23:59:00"
+    },
+    {
+      "date": "2025-12-22",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2025-12-22T00:00:00",
+      "last_timestamp": "2025-12-22T23:59:00"
+    },
+    {
+      "date": "2025-12-23",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-12-23T00:00:00",
+      "last_timestamp": "2025-12-23T23:59:00"
+    },
+    {
+      "date": "2025-12-24",
+      "records": 1110,
+      "valid_records": 1110,
+      "first_timestamp": "2025-12-24T00:00:00",
+      "last_timestamp": "2025-12-24T18:29:00"
+    },
+    {
+      "date": "2025-12-25",
+      "records": 49,
+      "valid_records": 49,
+      "first_timestamp": "2025-12-25T23:11:00",
+      "last_timestamp": "2025-12-25T23:59:00"
+    },
+    {
+      "date": "2025-12-26",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-12-26T00:00:00",
+      "last_timestamp": "2025-12-26T21:57:00"
+    },
+    {
+      "date": "2025-12-28",
+      "records": 59,
+      "valid_records": 59,
+      "first_timestamp": "2025-12-28T23:01:00",
+      "last_timestamp": "2025-12-28T23:59:00"
+    },
+    {
+      "date": "2025-12-29",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2025-12-29T00:00:00",
+      "last_timestamp": "2025-12-29T23:59:00"
+    },
+    {
+      "date": "2025-12-30",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2025-12-30T00:00:00",
+      "last_timestamp": "2025-12-30T23:59:00"
+    },
+    {
+      "date": "2025-12-31",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2025-12-31T00:00:00",
+      "last_timestamp": "2025-12-31T21:57:00"
+    },
+    {
+      "date": "2026-01-01",
+      "records": 55,
+      "valid_records": 55,
+      "first_timestamp": "2026-01-01T23:05:00",
+      "last_timestamp": "2026-01-01T23:59:00"
+    },
+    {
+      "date": "2026-01-02",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-01-02T00:00:00",
+      "last_timestamp": "2026-01-02T21:57:00"
+    },
+    {
+      "date": "2026-01-04",
+      "records": 53,
+      "valid_records": 53,
+      "first_timestamp": "2026-01-04T23:07:00",
+      "last_timestamp": "2026-01-04T23:59:00"
+    },
+    {
+      "date": "2026-01-05",
+      "records": 1374,
+      "valid_records": 1374,
+      "first_timestamp": "2026-01-05T00:00:00",
+      "last_timestamp": "2026-01-05T23:59:00"
+    },
+    {
+      "date": "2026-01-06",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-06T00:00:00",
+      "last_timestamp": "2026-01-06T23:59:00"
+    },
+    {
+      "date": "2026-01-07",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-07T00:00:00",
+      "last_timestamp": "2026-01-07T23:59:00"
+    },
+    {
+      "date": "2026-01-08",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-08T00:00:00",
+      "last_timestamp": "2026-01-08T23:59:00"
+    },
+    {
+      "date": "2026-01-09",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-01-09T00:00:00",
+      "last_timestamp": "2026-01-09T21:57:00"
+    },
+    {
+      "date": "2026-01-11",
+      "records": 57,
+      "valid_records": 57,
+      "first_timestamp": "2026-01-11T23:03:00",
+      "last_timestamp": "2026-01-11T23:59:00"
+    },
+    {
+      "date": "2026-01-12",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-12T00:00:00",
+      "last_timestamp": "2026-01-12T23:59:00"
+    },
+    {
+      "date": "2026-01-13",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-13T00:00:00",
+      "last_timestamp": "2026-01-13T23:59:00"
+    },
+    {
+      "date": "2026-01-14",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2026-01-14T00:00:00",
+      "last_timestamp": "2026-01-14T23:59:00"
+    },
+    {
+      "date": "2026-01-15",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-15T00:00:00",
+      "last_timestamp": "2026-01-15T23:59:00"
+    },
+    {
+      "date": "2026-01-16",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-01-16T00:00:00",
+      "last_timestamp": "2026-01-16T21:57:00"
+    },
+    {
+      "date": "2026-01-18",
+      "records": 51,
+      "valid_records": 51,
+      "first_timestamp": "2026-01-18T23:09:00",
+      "last_timestamp": "2026-01-18T23:59:00"
+    },
+    {
+      "date": "2026-01-19",
+      "records": 1227,
+      "valid_records": 1227,
+      "first_timestamp": "2026-01-19T00:00:00",
+      "last_timestamp": "2026-01-19T23:59:00"
+    },
+    {
+      "date": "2026-01-20",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-01-20T00:00:00",
+      "last_timestamp": "2026-01-20T23:59:00"
+    },
+    {
+      "date": "2026-01-21",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-21T00:00:00",
+      "last_timestamp": "2026-01-21T23:59:00"
+    },
+    {
+      "date": "2026-01-22",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-01-22T00:00:00",
+      "last_timestamp": "2026-01-22T23:59:00"
+    },
+    {
+      "date": "2026-01-23",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-01-23T00:00:00",
+      "last_timestamp": "2026-01-23T21:57:00"
+    },
+    {
+      "date": "2026-01-25",
+      "records": 57,
+      "valid_records": 57,
+      "first_timestamp": "2026-01-25T23:01:00",
+      "last_timestamp": "2026-01-25T23:59:00"
+    },
+    {
+      "date": "2026-01-26",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-26T00:00:00",
+      "last_timestamp": "2026-01-26T23:59:00"
+    },
+    {
+      "date": "2026-01-27",
+      "records": 1368,
+      "valid_records": 1368,
+      "first_timestamp": "2026-01-27T00:00:00",
+      "last_timestamp": "2026-01-27T23:59:00"
+    },
+    {
+      "date": "2026-01-28",
+      "records": 1373,
+      "valid_records": 1373,
+      "first_timestamp": "2026-01-28T00:00:00",
+      "last_timestamp": "2026-01-28T23:59:00"
+    },
+    {
+      "date": "2026-01-29",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-01-29T00:00:00",
+      "last_timestamp": "2026-01-29T23:59:00"
+    },
+    {
+      "date": "2026-01-30",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-01-30T00:00:00",
+      "last_timestamp": "2026-01-30T21:57:00"
+    },
+    {
+      "date": "2026-02-01",
+      "records": 50,
+      "valid_records": 50,
+      "first_timestamp": "2026-02-01T23:01:00",
+      "last_timestamp": "2026-02-01T23:59:00"
+    },
+    {
+      "date": "2026-02-02",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-02-02T00:00:00",
+      "last_timestamp": "2026-02-02T23:59:00"
+    },
+    {
+      "date": "2026-02-03",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-02-03T00:00:00",
+      "last_timestamp": "2026-02-03T23:59:00"
+    },
+    {
+      "date": "2026-02-04",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-02-04T00:00:00",
+      "last_timestamp": "2026-02-04T23:59:00"
+    },
+    {
+      "date": "2026-02-05",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-02-05T00:00:00",
+      "last_timestamp": "2026-02-05T23:59:00"
+    },
+    {
+      "date": "2026-02-06",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-02-06T00:00:00",
+      "last_timestamp": "2026-02-06T21:57:00"
+    },
+    {
+      "date": "2026-02-08",
+      "records": 58,
+      "valid_records": 58,
+      "first_timestamp": "2026-02-08T23:02:00",
+      "last_timestamp": "2026-02-08T23:59:00"
+    },
+    {
+      "date": "2026-02-09",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2026-02-09T00:00:00",
+      "last_timestamp": "2026-02-09T23:59:00"
+    },
+    {
+      "date": "2026-02-10",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-02-10T00:00:00",
+      "last_timestamp": "2026-02-10T23:59:00"
+    },
+    {
+      "date": "2026-02-11",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2026-02-11T00:00:00",
+      "last_timestamp": "2026-02-11T23:59:00"
+    },
+    {
+      "date": "2026-02-12",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-02-12T00:00:00",
+      "last_timestamp": "2026-02-12T23:59:00"
+    },
+    {
+      "date": "2026-02-13",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-02-13T00:00:00",
+      "last_timestamp": "2026-02-13T21:57:00"
+    },
+    {
+      "date": "2026-02-15",
+      "records": 58,
+      "valid_records": 58,
+      "first_timestamp": "2026-02-15T23:01:00",
+      "last_timestamp": "2026-02-15T23:59:00"
+    },
+    {
+      "date": "2026-02-16",
+      "records": 1229,
+      "valid_records": 1229,
+      "first_timestamp": "2026-02-16T00:00:00",
+      "last_timestamp": "2026-02-16T23:59:00"
+    },
+    {
+      "date": "2026-02-17",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2026-02-17T00:00:00",
+      "last_timestamp": "2026-02-17T23:59:00"
+    },
+    {
+      "date": "2026-02-18",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-02-18T00:00:00",
+      "last_timestamp": "2026-02-18T23:59:00"
+    },
+    {
+      "date": "2026-02-19",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-02-19T00:00:00",
+      "last_timestamp": "2026-02-19T23:59:00"
+    },
+    {
+      "date": "2026-02-20",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-02-20T00:00:00",
+      "last_timestamp": "2026-02-20T21:57:00"
+    },
+    {
+      "date": "2026-02-22",
+      "records": 59,
+      "valid_records": 59,
+      "first_timestamp": "2026-02-22T23:01:00",
+      "last_timestamp": "2026-02-22T23:59:00"
+    },
+    {
+      "date": "2026-02-23",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-02-23T00:00:00",
+      "last_timestamp": "2026-02-23T23:59:00"
+    },
+    {
+      "date": "2026-02-24",
+      "records": 1375,
+      "valid_records": 1375,
+      "first_timestamp": "2026-02-24T00:00:00",
+      "last_timestamp": "2026-02-24T23:59:00"
+    },
+    {
+      "date": "2026-02-25",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-02-25T00:00:00",
+      "last_timestamp": "2026-02-25T23:59:00"
+    },
+    {
+      "date": "2026-02-26",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-02-26T00:00:00",
+      "last_timestamp": "2026-02-26T23:59:00"
+    },
+    {
+      "date": "2026-02-27",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-02-27T00:00:00",
+      "last_timestamp": "2026-02-27T21:57:00"
+    },
+    {
+      "date": "2026-03-01",
+      "records": 53,
+      "valid_records": 53,
+      "first_timestamp": "2026-03-01T23:01:00",
+      "last_timestamp": "2026-03-01T23:59:00"
+    },
+    {
+      "date": "2026-03-02",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-02T00:00:00",
+      "last_timestamp": "2026-03-02T23:59:00"
+    },
+    {
+      "date": "2026-03-03",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-03-03T00:00:00",
+      "last_timestamp": "2026-03-03T23:59:00"
+    },
+    {
+      "date": "2026-03-04",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-04T00:00:00",
+      "last_timestamp": "2026-03-04T23:59:00"
+    },
+    {
+      "date": "2026-03-05",
+      "records": 1373,
+      "valid_records": 1373,
+      "first_timestamp": "2026-03-05T00:00:00",
+      "last_timestamp": "2026-03-05T23:59:00"
+    },
+    {
+      "date": "2026-03-06",
+      "records": 1318,
+      "valid_records": 1318,
+      "first_timestamp": "2026-03-06T00:00:00",
+      "last_timestamp": "2026-03-06T21:57:00"
+    },
+    {
+      "date": "2026-03-08",
+      "records": 117,
+      "valid_records": 117,
+      "first_timestamp": "2026-03-08T22:03:00",
+      "last_timestamp": "2026-03-08T23:59:00"
+    },
+    {
+      "date": "2026-03-09",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-09T00:00:00",
+      "last_timestamp": "2026-03-09T23:59:00"
+    },
+    {
+      "date": "2026-03-10",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-03-10T00:00:00",
+      "last_timestamp": "2026-03-10T23:59:00"
+    },
+    {
+      "date": "2026-03-11",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2026-03-11T00:00:00",
+      "last_timestamp": "2026-03-11T23:59:00"
+    },
+    {
+      "date": "2026-03-12",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-03-12T00:00:00",
+      "last_timestamp": "2026-03-12T23:59:00"
+    },
+    {
+      "date": "2026-03-13",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-03-13T00:00:00",
+      "last_timestamp": "2026-03-13T20:57:00"
+    },
+    {
+      "date": "2026-03-15",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-03-15T22:01:00",
+      "last_timestamp": "2026-03-15T23:59:00"
+    },
+    {
+      "date": "2026-03-16",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-16T00:00:00",
+      "last_timestamp": "2026-03-16T23:59:00"
+    },
+    {
+      "date": "2026-03-17",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-03-17T00:00:00",
+      "last_timestamp": "2026-03-17T23:59:00"
+    },
+    {
+      "date": "2026-03-18",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-18T00:00:00",
+      "last_timestamp": "2026-03-18T23:59:00"
+    },
+    {
+      "date": "2026-03-19",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-03-19T00:00:00",
+      "last_timestamp": "2026-03-19T23:59:00"
+    },
+    {
+      "date": "2026-03-20",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-03-20T00:00:00",
+      "last_timestamp": "2026-03-20T20:57:00"
+    },
+    {
+      "date": "2026-03-22",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-03-22T22:01:00",
+      "last_timestamp": "2026-03-22T23:59:00"
+    },
+    {
+      "date": "2026-03-23",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-03-23T00:00:00",
+      "last_timestamp": "2026-03-23T23:59:00"
+    },
+    {
+      "date": "2026-03-24",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-24T00:00:00",
+      "last_timestamp": "2026-03-24T23:59:00"
+    },
+    {
+      "date": "2026-03-25",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-25T00:00:00",
+      "last_timestamp": "2026-03-25T23:59:00"
+    },
+    {
+      "date": "2026-03-26",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-03-26T00:00:00",
+      "last_timestamp": "2026-03-26T23:59:00"
+    },
+    {
+      "date": "2026-03-27",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-03-27T00:00:00",
+      "last_timestamp": "2026-03-27T20:57:00"
+    },
+    {
+      "date": "2026-03-29",
+      "records": 116,
+      "valid_records": 116,
+      "first_timestamp": "2026-03-29T22:04:00",
+      "last_timestamp": "2026-03-29T23:59:00"
+    },
+    {
+      "date": "2026-03-30",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-30T00:00:00",
+      "last_timestamp": "2026-03-30T23:59:00"
+    },
+    {
+      "date": "2026-03-31",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-03-31T00:00:00",
+      "last_timestamp": "2026-03-31T23:59:00"
+    },
+    {
+      "date": "2026-04-01",
+      "records": 1362,
+      "valid_records": 1362,
+      "first_timestamp": "2026-04-01T00:00:00",
+      "last_timestamp": "2026-04-01T23:59:00"
+    },
+    {
+      "date": "2026-04-02",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-04-02T00:00:00",
+      "last_timestamp": "2026-04-02T20:57:00"
+    },
+    {
+      "date": "2026-04-05",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-04-05T22:01:00",
+      "last_timestamp": "2026-04-05T23:59:00"
+    },
+    {
+      "date": "2026-04-06",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-06T00:00:00",
+      "last_timestamp": "2026-04-06T23:59:00"
+    },
+    {
+      "date": "2026-04-07",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-07T00:00:00",
+      "last_timestamp": "2026-04-07T23:59:00"
+    },
+    {
+      "date": "2026-04-08",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-08T00:00:00",
+      "last_timestamp": "2026-04-08T23:59:00"
+    },
+    {
+      "date": "2026-04-09",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-09T00:00:00",
+      "last_timestamp": "2026-04-09T23:59:00"
+    },
+    {
+      "date": "2026-04-10",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-04-10T00:00:00",
+      "last_timestamp": "2026-04-10T20:57:00"
+    },
+    {
+      "date": "2026-04-12",
+      "records": 114,
+      "valid_records": 114,
+      "first_timestamp": "2026-04-12T22:06:00",
+      "last_timestamp": "2026-04-12T23:59:00"
+    },
+    {
+      "date": "2026-04-13",
+      "records": 1377,
+      "valid_records": 1377,
+      "flat_candles": 1,
+      "first_timestamp": "2026-04-13T00:00:00",
+      "last_timestamp": "2026-04-13T23:59:00"
+    },
+    {
+      "date": "2026-04-14",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-14T00:00:00",
+      "last_timestamp": "2026-04-14T23:59:00"
+    },
+    {
+      "date": "2026-04-15",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2026-04-15T00:00:00",
+      "last_timestamp": "2026-04-15T23:59:00"
+    },
+    {
+      "date": "2026-04-16",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-04-16T00:00:00",
+      "last_timestamp": "2026-04-16T23:59:00"
+    },
+    {
+      "date": "2026-04-17",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-04-17T00:00:00",
+      "last_timestamp": "2026-04-17T20:57:00"
+    },
+    {
+      "date": "2026-04-19",
+      "records": 118,
+      "valid_records": 118,
+      "first_timestamp": "2026-04-19T22:01:00",
+      "last_timestamp": "2026-04-19T23:59:00"
+    },
+    {
+      "date": "2026-04-20",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-04-20T00:00:00",
+      "last_timestamp": "2026-04-20T23:59:00"
+    },
+    {
+      "date": "2026-04-21",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-04-21T00:00:00",
+      "last_timestamp": "2026-04-21T23:59:00"
+    },
+    {
+      "date": "2026-04-22",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-04-22T00:00:00",
+      "last_timestamp": "2026-04-22T23:59:00"
+    },
+    {
+      "date": "2026-04-23",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-23T00:00:00",
+      "last_timestamp": "2026-04-23T23:59:00"
+    },
+    {
+      "date": "2026-04-24",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-04-24T00:00:00",
+      "last_timestamp": "2026-04-24T20:57:00"
+    },
+    {
+      "date": "2026-04-26",
+      "records": 118,
+      "valid_records": 118,
+      "first_timestamp": "2026-04-26T22:02:00",
+      "last_timestamp": "2026-04-26T23:59:00"
+    },
+    {
+      "date": "2026-04-27",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-27T00:00:00",
+      "last_timestamp": "2026-04-27T23:59:00"
+    },
+    {
+      "date": "2026-04-28",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-28T00:00:00",
+      "last_timestamp": "2026-04-28T23:59:00"
+    },
+    {
+      "date": "2026-04-29",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-29T00:00:00",
+      "last_timestamp": "2026-04-29T23:59:00"
+    },
+    {
+      "date": "2026-04-30",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-04-30T00:00:00",
+      "last_timestamp": "2026-04-30T23:59:00"
+    },
+    {
+      "date": "2026-05-01",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-05-01T00:00:00",
+      "last_timestamp": "2026-05-01T20:57:00"
+    },
+    {
+      "date": "2026-05-03",
+      "records": 117,
+      "valid_records": 117,
+      "first_timestamp": "2026-05-03T22:03:00",
+      "last_timestamp": "2026-05-03T23:59:00"
+    },
+    {
+      "date": "2026-05-04",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-05-04T00:00:00",
+      "last_timestamp": "2026-05-04T23:59:00"
+    },
+    {
+      "date": "2026-05-05",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-05-05T00:00:00",
+      "last_timestamp": "2026-05-05T23:59:00"
+    },
+    {
+      "date": "2026-05-06",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-05-06T00:00:00",
+      "last_timestamp": "2026-05-06T23:59:00"
+    },
+    {
+      "date": "2026-05-07",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-05-07T00:00:00",
+      "last_timestamp": "2026-05-07T23:59:00"
+    },
+    {
+      "date": "2026-05-08",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-05-08T00:00:00",
+      "last_timestamp": "2026-05-08T20:57:00"
+    },
+    {
+      "date": "2026-05-10",
+      "records": 118,
+      "valid_records": 118,
+      "first_timestamp": "2026-05-10T22:02:00",
+      "last_timestamp": "2026-05-10T23:59:00"
+    },
+    {
+      "date": "2026-05-11",
+      "records": 1377,
+      "valid_records": 1377,
+      "first_timestamp": "2026-05-11T00:00:00",
+      "last_timestamp": "2026-05-11T23:59:00"
+    },
+    {
+      "date": "2026-05-12",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-12T00:00:00",
+      "last_timestamp": "2026-05-12T23:59:00"
+    },
+    {
+      "date": "2026-05-13",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-13T00:00:00",
+      "last_timestamp": "2026-05-13T23:59:00"
+    },
+    {
+      "date": "2026-05-14",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-14T00:00:00",
+      "last_timestamp": "2026-05-14T23:59:00"
+    },
+    {
+      "date": "2026-05-15",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-05-15T00:00:00",
+      "last_timestamp": "2026-05-15T20:57:00"
+    },
+    {
+      "date": "2026-05-17",
+      "records": 118,
+      "valid_records": 118,
+      "first_timestamp": "2026-05-17T22:02:00",
+      "last_timestamp": "2026-05-17T23:59:00"
+    },
+    {
+      "date": "2026-05-18",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-18T00:00:00",
+      "last_timestamp": "2026-05-18T23:59:00"
+    },
+    {
+      "date": "2026-05-19",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-19T00:00:00",
+      "last_timestamp": "2026-05-19T23:59:00"
+    },
+    {
+      "date": "2026-05-20",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-20T00:00:00",
+      "last_timestamp": "2026-05-20T23:59:00"
+    },
+    {
+      "date": "2026-05-21",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-21T00:00:00",
+      "last_timestamp": "2026-05-21T23:59:00"
+    },
+    {
+      "date": "2026-05-22",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-05-22T00:00:00",
+      "last_timestamp": "2026-05-22T20:57:00"
+    },
+    {
+      "date": "2026-05-24",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-05-24T22:01:00",
+      "last_timestamp": "2026-05-24T23:59:00"
+    },
+    {
+      "date": "2026-05-25",
+      "records": 1229,
+      "valid_records": 1229,
+      "first_timestamp": "2026-05-25T00:00:00",
+      "last_timestamp": "2026-05-25T23:59:00"
+    },
+    {
+      "date": "2026-05-26",
+      "records": 1376,
+      "valid_records": 1376,
+      "first_timestamp": "2026-05-26T00:00:00",
+      "last_timestamp": "2026-05-26T23:59:00"
+    },
+    {
+      "date": "2026-05-27",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-27T00:00:00",
+      "last_timestamp": "2026-05-27T23:59:00"
+    },
+    {
+      "date": "2026-05-28",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-05-28T00:00:00",
+      "last_timestamp": "2026-05-28T23:59:00"
+    },
+    {
+      "date": "2026-05-29",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-05-29T00:00:00",
+      "last_timestamp": "2026-05-29T20:57:00"
+    },
+    {
+      "date": "2026-05-31",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-05-31T22:01:00",
+      "last_timestamp": "2026-05-31T23:59:00"
+    },
+    {
+      "date": "2026-06-01",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-01T00:00:00",
+      "last_timestamp": "2026-06-01T23:59:00"
+    },
+    {
+      "date": "2026-06-02",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-02T00:00:00",
+      "last_timestamp": "2026-06-02T23:59:00"
+    },
+    {
+      "date": "2026-06-03",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-03T00:00:00",
+      "last_timestamp": "2026-06-03T23:59:00"
+    },
+    {
+      "date": "2026-06-04",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-04T00:00:00",
+      "last_timestamp": "2026-06-04T23:59:00"
+    },
+    {
+      "date": "2026-06-05",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-06-05T00:00:00",
+      "last_timestamp": "2026-06-05T20:57:00"
+    },
+    {
+      "date": "2026-06-07",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-06-07T22:01:00",
+      "last_timestamp": "2026-06-07T23:59:00"
+    },
+    {
+      "date": "2026-06-08",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-08T00:00:00",
+      "last_timestamp": "2026-06-08T23:59:00"
+    },
+    {
+      "date": "2026-06-09",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-09T00:00:00",
+      "last_timestamp": "2026-06-09T23:59:00"
+    },
+    {
+      "date": "2026-06-10",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-10T00:00:00",
+      "last_timestamp": "2026-06-10T23:59:00"
+    },
+    {
+      "date": "2026-06-11",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-11T00:00:00",
+      "last_timestamp": "2026-06-11T23:59:00"
+    },
+    {
+      "date": "2026-06-12",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-06-12T00:00:00",
+      "last_timestamp": "2026-06-12T20:57:00"
+    },
+    {
+      "date": "2026-06-14",
+      "records": 118,
+      "valid_records": 118,
+      "first_timestamp": "2026-06-14T22:02:00",
+      "last_timestamp": "2026-06-14T23:59:00"
+    },
+    {
+      "date": "2026-06-15",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-15T00:00:00",
+      "last_timestamp": "2026-06-15T23:59:00"
+    },
+    {
+      "date": "2026-06-16",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-16T00:00:00",
+      "last_timestamp": "2026-06-16T23:59:00"
+    },
+    {
+      "date": "2026-06-17",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-17T00:00:00",
+      "last_timestamp": "2026-06-17T23:59:00"
+    },
+    {
+      "date": "2026-06-18",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-18T00:00:00",
+      "last_timestamp": "2026-06-18T23:59:00"
+    },
+    {
+      "date": "2026-06-19",
+      "records": 1020,
+      "valid_records": 1020,
+      "first_timestamp": "2026-06-19T00:00:00",
+      "last_timestamp": "2026-06-19T16:59:00"
+    },
+    {
+      "date": "2026-06-21",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-06-21T22:01:00",
+      "last_timestamp": "2026-06-21T23:59:00"
+    },
+    {
+      "date": "2026-06-22",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-22T00:00:00",
+      "last_timestamp": "2026-06-22T23:59:00"
+    },
+    {
+      "date": "2026-06-23",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-23T00:00:00",
+      "last_timestamp": "2026-06-23T23:59:00"
+    },
+    {
+      "date": "2026-06-24",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-24T00:00:00",
+      "last_timestamp": "2026-06-24T23:59:00"
+    },
+    {
+      "date": "2026-06-25",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-25T00:00:00",
+      "last_timestamp": "2026-06-25T23:59:00"
+    },
+    {
+      "date": "2026-06-26",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-06-26T00:00:00",
+      "last_timestamp": "2026-06-26T20:57:00"
+    },
+    {
+      "date": "2026-06-28",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-06-28T22:01:00",
+      "last_timestamp": "2026-06-28T23:59:00"
+    },
+    {
+      "date": "2026-06-29",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-29T00:00:00",
+      "last_timestamp": "2026-06-29T23:59:00"
+    },
+    {
+      "date": "2026-06-30",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-06-30T00:00:00",
+      "last_timestamp": "2026-06-30T23:59:00"
+    },
+    {
+      "date": "2026-07-01",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-01T00:00:00",
+      "last_timestamp": "2026-07-01T23:59:00"
+    },
+    {
+      "date": "2026-07-02",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-02T00:00:00",
+      "last_timestamp": "2026-07-02T23:59:00"
+    },
+    {
+      "date": "2026-07-03",
+      "records": 1020,
+      "valid_records": 1020,
+      "first_timestamp": "2026-07-03T00:00:00",
+      "last_timestamp": "2026-07-03T16:59:00"
+    },
+    {
+      "date": "2026-07-05",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-07-05T22:01:00",
+      "last_timestamp": "2026-07-05T23:59:00"
+    },
+    {
+      "date": "2026-07-06",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-06T00:00:00",
+      "last_timestamp": "2026-07-06T23:59:00"
+    },
+    {
+      "date": "2026-07-07",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-07T00:00:00",
+      "last_timestamp": "2026-07-07T23:59:00"
+    },
+    {
+      "date": "2026-07-08",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-08T00:00:00",
+      "last_timestamp": "2026-07-08T23:59:00"
+    },
+    {
+      "date": "2026-07-09",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-09T00:00:00",
+      "last_timestamp": "2026-07-09T23:59:00"
+    },
+    {
+      "date": "2026-07-10",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-07-10T00:00:00",
+      "last_timestamp": "2026-07-10T20:57:00"
+    },
+    {
+      "date": "2026-07-12",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-07-12T22:01:00",
+      "last_timestamp": "2026-07-12T23:59:00"
+    },
+    {
+      "date": "2026-07-13",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-13T00:00:00",
+      "last_timestamp": "2026-07-13T23:59:00"
+    },
+    {
+      "date": "2026-07-14",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-14T00:00:00",
+      "last_timestamp": "2026-07-14T23:59:00"
+    },
+    {
+      "date": "2026-07-15",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-15T00:00:00",
+      "last_timestamp": "2026-07-15T23:59:00"
+    },
+    {
+      "date": "2026-07-16",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-16T00:00:00",
+      "last_timestamp": "2026-07-16T23:59:00"
+    },
+    {
+      "date": "2026-07-17",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-07-17T00:00:00",
+      "last_timestamp": "2026-07-17T20:57:00"
+    },
+    {
+      "date": "2026-07-19",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-07-19T22:01:00",
+      "last_timestamp": "2026-07-19T23:59:00"
+    },
+    {
+      "date": "2026-07-20",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-20T00:00:00",
+      "last_timestamp": "2026-07-20T23:59:00"
+    },
+    {
+      "date": "2026-07-21",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-21T00:00:00",
+      "last_timestamp": "2026-07-21T23:59:00"
+    },
+    {
+      "date": "2026-07-22",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-22T00:00:00",
+      "last_timestamp": "2026-07-22T23:59:00"
+    },
+    {
+      "date": "2026-07-23",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-23T00:00:00",
+      "last_timestamp": "2026-07-23T23:59:00"
+    },
+    {
+      "date": "2026-07-24",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-07-24T00:00:00",
+      "last_timestamp": "2026-07-24T20:57:00"
+    },
+    {
+      "date": "2026-07-26",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-07-26T22:01:00",
+      "last_timestamp": "2026-07-26T23:59:00"
+    },
+    {
+      "date": "2026-07-27",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-27T00:00:00",
+      "last_timestamp": "2026-07-27T23:59:00"
+    },
+    {
+      "date": "2026-07-28",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-28T00:00:00",
+      "last_timestamp": "2026-07-28T23:59:00"
+    },
+    {
+      "date": "2026-07-29",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-29T00:00:00",
+      "last_timestamp": "2026-07-29T23:59:00"
+    },
+    {
+      "date": "2026-07-30",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-07-30T00:00:00",
+      "last_timestamp": "2026-07-30T23:59:00"
+    },
+    {
+      "date": "2026-07-31",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-07-31T00:00:00",
+      "last_timestamp": "2026-07-31T20:57:00"
+    },
+    {
+      "date": "2026-08-02",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-08-02T22:01:00",
+      "last_timestamp": "2026-08-02T23:59:00"
+    },
+    {
+      "date": "2026-08-03",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-03T00:00:00",
+      "last_timestamp": "2026-08-03T23:59:00"
+    },
+    {
+      "date": "2026-08-04",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-04T00:00:00",
+      "last_timestamp": "2026-08-04T23:59:00"
+    },
+    {
+      "date": "2026-08-05",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-05T00:00:00",
+      "last_timestamp": "2026-08-05T23:59:00"
+    },
+    {
+      "date": "2026-08-06",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-06T00:00:00",
+      "last_timestamp": "2026-08-06T23:59:00"
+    },
+    {
+      "date": "2026-08-07",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-08-07T00:00:00",
+      "last_timestamp": "2026-08-07T20:57:00"
+    },
+    {
+      "date": "2026-08-09",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-08-09T22:01:00",
+      "last_timestamp": "2026-08-09T23:59:00"
+    },
+    {
+      "date": "2026-08-10",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-10T00:00:00",
+      "last_timestamp": "2026-08-10T23:59:00"
+    },
+    {
+      "date": "2026-08-11",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-11T00:00:00",
+      "last_timestamp": "2026-08-11T23:59:00"
+    },
+    {
+      "date": "2026-08-12",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-12T00:00:00",
+      "last_timestamp": "2026-08-12T23:59:00"
+    },
+    {
+      "date": "2026-08-13",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-13T00:00:00",
+      "last_timestamp": "2026-08-13T23:59:00"
+    },
+    {
+      "date": "2026-08-14",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-08-14T00:00:00",
+      "last_timestamp": "2026-08-14T20:57:00"
+    },
+    {
+      "date": "2026-08-16",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-08-16T22:01:00",
+      "last_timestamp": "2026-08-16T23:59:00"
+    },
+    {
+      "date": "2026-08-17",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-17T00:00:00",
+      "last_timestamp": "2026-08-17T23:59:00"
+    },
+    {
+      "date": "2026-08-18",
+      "records": 1374,
+      "valid_records": 1374,
+      "first_timestamp": "2026-08-18T00:00:00",
+      "last_timestamp": "2026-08-18T23:59:00"
+    },
+    {
+      "date": "2026-08-19",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-19T00:00:00",
+      "last_timestamp": "2026-08-19T23:59:00"
+    },
+    {
+      "date": "2026-08-20",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-20T00:00:00",
+      "last_timestamp": "2026-08-20T23:59:00"
+    },
+    {
+      "date": "2026-08-21",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-08-21T00:00:00",
+      "last_timestamp": "2026-08-21T20:57:00"
+    },
+    {
+      "date": "2026-08-23",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-08-23T22:01:00",
+      "last_timestamp": "2026-08-23T23:59:00"
+    },
+    {
+      "date": "2026-08-24",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-24T00:00:00",
+      "last_timestamp": "2026-08-24T23:59:00"
+    },
+    {
+      "date": "2026-08-25",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-25T00:00:00",
+      "last_timestamp": "2026-08-25T23:59:00"
+    },
+    {
+      "date": "2026-08-26",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-26T00:00:00",
+      "last_timestamp": "2026-08-26T23:59:00"
+    },
+    {
+      "date": "2026-08-27",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-27T00:00:00",
+      "last_timestamp": "2026-08-27T23:59:00"
+    },
+    {
+      "date": "2026-08-28",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-08-28T00:00:00",
+      "last_timestamp": "2026-08-28T20:57:00"
+    },
+    {
+      "date": "2026-08-30",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-08-30T22:01:00",
+      "last_timestamp": "2026-08-30T23:59:00"
+    },
+    {
+      "date": "2026-08-31",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-08-31T00:00:00",
+      "last_timestamp": "2026-08-31T23:59:00"
+    },
+    {
+      "date": "2026-09-01",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-01T00:00:00",
+      "last_timestamp": "2026-09-01T23:59:00"
+    },
+    {
+      "date": "2026-09-02",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-02T00:00:00",
+      "last_timestamp": "2026-09-02T23:59:00"
+    },
+    {
+      "date": "2026-09-03",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-03T00:00:00",
+      "last_timestamp": "2026-09-03T23:59:00"
+    },
+    {
+      "date": "2026-09-04",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-09-04T00:00:00",
+      "last_timestamp": "2026-09-04T20:57:00"
+    },
+    {
+      "date": "2026-09-06",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-09-06T22:01:00",
+      "last_timestamp": "2026-09-06T23:59:00"
+    },
+    {
+      "date": "2026-09-07",
+      "records": 1227,
+      "valid_records": 1227,
+      "first_timestamp": "2026-09-07T00:00:00",
+      "last_timestamp": "2026-09-07T23:59:00"
+    },
+    {
+      "date": "2026-09-08",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-08T00:00:00",
+      "last_timestamp": "2026-09-08T23:59:00"
+    },
+    {
+      "date": "2026-09-09",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-09T00:00:00",
+      "last_timestamp": "2026-09-09T23:59:00"
+    },
+    {
+      "date": "2026-09-10",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-10T00:00:00",
+      "last_timestamp": "2026-09-10T23:59:00"
+    },
+    {
+      "date": "2026-09-11",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-09-11T00:00:00",
+      "last_timestamp": "2026-09-11T20:57:00"
+    },
+    {
+      "date": "2026-09-13",
+      "records": 115,
+      "valid_records": 115,
+      "first_timestamp": "2026-09-13T22:05:00",
+      "last_timestamp": "2026-09-13T23:59:00"
+    },
+    {
+      "date": "2026-09-14",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-14T00:00:00",
+      "last_timestamp": "2026-09-14T23:59:00"
+    },
+    {
+      "date": "2026-09-15",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-15T00:00:00",
+      "last_timestamp": "2026-09-15T23:59:00"
+    },
+    {
+      "date": "2026-09-16",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-16T00:00:00",
+      "last_timestamp": "2026-09-16T23:59:00"
+    },
+    {
+      "date": "2026-09-17",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-17T00:00:00",
+      "last_timestamp": "2026-09-17T23:59:00"
+    },
+    {
+      "date": "2026-09-18",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-09-18T00:00:00",
+      "last_timestamp": "2026-09-18T20:57:00"
+    },
+    {
+      "date": "2026-09-20",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-09-20T22:01:00",
+      "last_timestamp": "2026-09-20T23:59:00"
+    },
+    {
+      "date": "2026-09-21",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-21T00:00:00",
+      "last_timestamp": "2026-09-21T23:59:00"
+    },
+    {
+      "date": "2026-09-22",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-22T00:00:00",
+      "last_timestamp": "2026-09-22T23:59:00"
+    },
+    {
+      "date": "2026-09-23",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-23T00:00:00",
+      "last_timestamp": "2026-09-23T23:59:00"
+    },
+    {
+      "date": "2026-09-24",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-24T00:00:00",
+      "last_timestamp": "2026-09-24T23:59:00"
+    },
+    {
+      "date": "2026-09-25",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-09-25T00:00:00",
+      "last_timestamp": "2026-09-25T20:57:00"
+    },
+    {
+      "date": "2026-09-27",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-09-27T22:01:00",
+      "last_timestamp": "2026-09-27T23:59:00"
+    },
+    {
+      "date": "2026-09-28",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-28T00:00:00",
+      "last_timestamp": "2026-09-28T23:59:00"
+    },
+    {
+      "date": "2026-09-29",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-29T00:00:00",
+      "last_timestamp": "2026-09-29T23:59:00"
+    },
+    {
+      "date": "2026-09-30",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-09-30T00:00:00",
+      "last_timestamp": "2026-09-30T23:59:00"
+    },
+    {
+      "date": "2026-10-01",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-01T00:00:00",
+      "last_timestamp": "2026-10-01T23:59:00"
+    },
+    {
+      "date": "2026-10-02",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-10-02T00:00:00",
+      "last_timestamp": "2026-10-02T20:57:00"
+    },
+    {
+      "date": "2026-10-04",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-10-04T22:01:00",
+      "last_timestamp": "2026-10-04T23:59:00"
+    },
+    {
+      "date": "2026-10-05",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-05T00:00:00",
+      "last_timestamp": "2026-10-05T23:59:00"
+    },
+    {
+      "date": "2026-10-06",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-06T00:00:00",
+      "last_timestamp": "2026-10-06T23:59:00"
+    },
+    {
+      "date": "2026-10-07",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-07T00:00:00",
+      "last_timestamp": "2026-10-07T23:59:00"
+    },
+    {
+      "date": "2026-10-08",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-08T00:00:00",
+      "last_timestamp": "2026-10-08T23:59:00"
+    },
+    {
+      "date": "2026-10-09",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-10-09T00:00:00",
+      "last_timestamp": "2026-10-09T20:57:00"
+    },
+    {
+      "date": "2026-10-11",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-10-11T22:01:00",
+      "last_timestamp": "2026-10-11T23:59:00"
+    },
+    {
+      "date": "2026-10-12",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-12T00:00:00",
+      "last_timestamp": "2026-10-12T23:59:00"
+    },
+    {
+      "date": "2026-10-13",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-13T00:00:00",
+      "last_timestamp": "2026-10-13T23:59:00"
+    },
+    {
+      "date": "2026-10-14",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-14T00:00:00",
+      "last_timestamp": "2026-10-14T23:59:00"
+    },
+    {
+      "date": "2026-10-15",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-15T00:00:00",
+      "last_timestamp": "2026-10-15T23:59:00"
+    },
+    {
+      "date": "2026-10-16",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-10-16T00:00:00",
+      "last_timestamp": "2026-10-16T20:57:00"
+    },
+    {
+      "date": "2026-10-18",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-10-18T22:01:00",
+      "last_timestamp": "2026-10-18T23:59:00"
+    },
+    {
+      "date": "2026-10-19",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-19T00:00:00",
+      "last_timestamp": "2026-10-19T23:59:00"
+    },
+    {
+      "date": "2026-10-20",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-20T00:00:00",
+      "last_timestamp": "2026-10-20T23:59:00"
+    },
+    {
+      "date": "2026-10-21",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-21T00:00:00",
+      "last_timestamp": "2026-10-21T23:59:00"
+    },
+    {
+      "date": "2026-10-22",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-22T00:00:00",
+      "last_timestamp": "2026-10-22T23:59:00"
+    },
+    {
+      "date": "2026-10-23",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-10-23T00:00:00",
+      "last_timestamp": "2026-10-23T20:57:00"
+    },
+    {
+      "date": "2026-10-25",
+      "records": 119,
+      "valid_records": 119,
+      "first_timestamp": "2026-10-25T22:01:00",
+      "last_timestamp": "2026-10-25T23:59:00"
+    },
+    {
+      "date": "2026-10-26",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-26T00:00:00",
+      "last_timestamp": "2026-10-26T23:59:00"
+    },
+    {
+      "date": "2026-10-27",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-27T00:00:00",
+      "last_timestamp": "2026-10-27T23:59:00"
+    },
+    {
+      "date": "2026-10-28",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-28T00:00:00",
+      "last_timestamp": "2026-10-28T23:59:00"
+    },
+    {
+      "date": "2026-10-29",
+      "records": 1378,
+      "valid_records": 1378,
+      "first_timestamp": "2026-10-29T00:00:00",
+      "last_timestamp": "2026-10-29T23:59:00"
+    },
+    {
+      "date": "2026-10-30",
+      "records": 1258,
+      "valid_records": 1258,
+      "first_timestamp": "2026-10-30T00:00:00",
+      "last_timestamp": "2026-10-30T20:57:00"
+    }
+  ],
+  "file_errors": [],
+  "limitations": [
+    "No timezone conversion was performed.",
+    "Price basis remains unknown; OHLC values are not classified as BID, ASK or MID.",
+    "Spread is retained in raw broker points; no price-unit conversion was performed.",
+    "TickVolume is treated as tick count, not traded volume.",
+    "Gap counts are measured within individual files; no market-session calendar is applied."
+  ],
+  "quality_status": "PASS"
+}
