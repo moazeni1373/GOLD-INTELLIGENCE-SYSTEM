@@ -103,3 +103,6 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+# Generated Gold Reserve bundle artifacts
+/_gold_bundle/
+/gold_reserve_ingestion_bundle.zip

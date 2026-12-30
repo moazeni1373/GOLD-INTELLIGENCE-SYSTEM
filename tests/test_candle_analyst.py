@@ -14,6 +14,10 @@ from gis.agents.handlers.candle_analyst import (
 )
 
 
+
+    def get_algospecial_staging_candles(self, **kwargs):
+        self.calls.append(("research_candles", kwargs))
+        return ()
 class FakeDataAccess:
     def __init__(self, candles=(), prices=()):
         self.candles = candles
@@ -149,4 +153,5 @@ def test_handler_uses_point_in_time_execution_timestamp():
     calls = dict(service.calls)
     assert calls["candles"]["as_of"] == result.started_at
     assert calls["prices"]["as_of"] == result.started_at
+
 
